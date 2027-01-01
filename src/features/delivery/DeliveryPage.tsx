@@ -55,7 +55,7 @@ export const DeliveryPage: React.FC = () => {
             render: (r) => (
               <div>
                 <p className="font-medium text-xs text-navy-900">{state.hospitals.find((h) => h.id === r.hospitalId)?.name}</p>
-                <p className="text-[11px] text-slate-500">{r.ward}{r.patientName ? ` · ${r.patientName}` : ''}</p>
+                <p className="text-[0.6875rem] text-slate-500">{r.ward}{r.patientName ? ` · ${r.patientName}` : ''}</p>
               </div>
             ),
           },

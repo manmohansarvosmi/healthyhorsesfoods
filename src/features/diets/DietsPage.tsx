@@ -92,7 +92,7 @@ export const DietsPage: React.FC = () => {
             { key: 'orderNo', header: 'Order No.', render: (r) => <span className="font-mono text-xs font-medium text-navy-900">{r.orderNo}</span> },
             { key: 'date', header: 'Date', render: (r) => <span className="font-mono text-xs">{r.date}</span> },
             { key: 'orderType', header: 'Type' },
-            { key: 'ward', header: 'Ward / Hospital', render: (r) => <div><p className="text-xs font-medium">{r.ward || 'Patient'}</p><p className="text-[11px] text-slate-500">{state.hospitals.find((h) => h.id === r.hospitalId)?.name}</p></div> },
+            { key: 'ward', header: 'Ward / Hospital', render: (r) => <div><p className="text-xs font-medium">{r.ward || 'Patient'}</p><p className="text-[0.6875rem] text-slate-500">{state.hospitals.find((h) => h.id === r.hospitalId)?.name}</p></div> },
             { key: 'dietTypeId', header: 'Diet Type', render: (r) => state.dietTypes.find((d) => d.id === r.dietTypeId)?.name || r.dietTypeId },
             { key: 'mealSlot', header: 'Meal' },
             { key: 'servings', header: 'Servings', align: 'right', render: (r) => <span className="font-mono font-semibold">{r.servings}</span> },
@@ -131,7 +131,7 @@ export const DietsPage: React.FC = () => {
             { key: 'fromDietTypeId', header: 'From Diet', render: (r) => state.dietTypes.find((d) => d.id === r.fromDietTypeId)?.name },
             { key: 'toDietTypeId', header: 'To Diet', render: (r) => <span className="font-medium text-teal-700">{state.dietTypes.find((d) => d.id === r.toDietTypeId)?.name}</span> },
             { key: 'effectiveMeal', header: 'Effective Meal' },
-            { key: 'reason', header: 'Clinical Reason', className: 'max-w-[220px] truncate' },
+            { key: 'reason', header: 'Clinical Reason', className: 'max-w-[13.75rem] truncate' },
             { key: 'status', header: 'Status', render: (r) => <StatusText status={r.status} /> },
             {
               key: 'actions',

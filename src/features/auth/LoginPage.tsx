@@ -59,7 +59,7 @@ export const LoginPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-[#f7f4f7] flex flex-col lg:flex-row">
       {/* Left Brand Hero Panel with Photorealistic Clinical Kitchen Backdrop */}
-      <div className="relative lg:w-[54%] overflow-hidden bg-[#330624] text-white flex flex-col justify-between p-8 lg:p-14 min-h-[380px]">
+      <div className="relative lg:w-[54%] overflow-hidden bg-[#330624] text-white flex flex-col justify-between p-8 lg:p-14 min-h-[23.75rem]">
         <img
           src="/src/assets/images/clinical_kitchen_hero_1798739493348.jpg"
           alt="Modern hospital central kitchen facility"
@@ -86,10 +86,10 @@ export const LoginPage: React.FC = () => {
         </div>
 
         <div className="relative z-10 my-10 max-w-xl">
-          <h1 className="font-display text-3xl lg:text-[40px] font-bold tracking-tight leading-[1.15]">
+          <h1 className="font-display text-3xl lg:text-[2.5rem] font-bold tracking-tight leading-[1.15]">
             Clinical nutrition and multi-branch kitchen operations, unified.
           </h1>
-          <p className="mt-4 text-sm lg:text-[15px] text-slate-200/90 leading-relaxed max-w-lg">
+          <p className="mt-4 text-sm lg:text-[0.9375rem] text-slate-200/90 leading-relaxed max-w-lg">
             End-to-end operational control across Head Office and {state.branches.length} hospital kitchens —
             spanning HRMS, attendance &amp; payroll, patient diets, recipe scaling, batch production, FEFO
             inventory, billing, canteen POS, ward delivery, and double-entry finance.
@@ -167,7 +167,7 @@ export const LoginPage: React.FC = () => {
                     setValue('role', qr.role);
                     login(qr.email, qr.role, qr.branch);
                   }}
-                  className="rounded-lg border border-slate-200 bg-slate-50/80 px-2.5 py-2 text-[11px] font-medium text-slate-700 hover:border-teal-600 hover:bg-teal-50 hover:text-navy-900 transition-all truncate"
+                  className="rounded-lg border border-slate-200 bg-slate-50/80 px-2.5 py-2 text-[0.6875rem] font-medium text-slate-700 hover:border-teal-600 hover:bg-teal-50 hover:text-navy-900 transition-all truncate"
                 >
                   {ROLE_LABELS[qr.role]}
                 </button>

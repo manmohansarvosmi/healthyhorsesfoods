@@ -50,7 +50,7 @@ export const TasksPage: React.FC = () => {
         exportFilename="tasks_report"
         exportTitle="Operational Tasks Report"
         columns={[
-          { key: 'title', header: 'Task', render: (r) => <div><p className="font-medium text-navy-900">{r.title}</p><p className="text-xs text-slate-500 truncate max-w-[260px]">{r.description}</p></div> },
+          { key: 'title', header: 'Task', render: (r) => <div><p className="font-medium text-navy-900">{r.title}</p><p className="text-xs text-slate-500 truncate max-w-[16.25rem]">{r.description}</p></div> },
           { key: 'assigneeId', header: 'Assignee', render: (r) => state.employees.find((e) => e.id === r.assigneeId)?.name || '—' },
           { key: 'departmentId', header: 'Department', render: (r) => state.departments.find((d) => d.id === r.departmentId)?.code || '—' },
           { key: 'priority', header: 'Priority', render: (r) => <StatusText status={r.priority} /> },
@@ -61,8 +61,8 @@ export const TasksPage: React.FC = () => {
             render: (r) => (
               <Dropdown
                 value={r.status}
-                className="w-[128px]"
-                menuClassName="min-w-[140px]"
+                className="w-[8rem]"
+                menuClassName="min-w-[8.75rem]"
                 onChange={(val) => upsertTask({ ...r, status: val as TaskItem['status'] })}
                 options={['Todo', 'In Progress', 'Review', 'Completed'].map((st) => ({
                   value: st,

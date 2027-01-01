@@ -238,7 +238,7 @@ export const CanteenPosPage: React.FC = () => {
         <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1.5 rounded-xl erp-surface px-3.5 py-2 text-xs">
           <div className="flex items-center gap-1.5">
             <TrendingUp className="h-3.5 w-3.5 text-teal-600 shrink-0" />
-            <span className="text-[11px] text-slate-500">
+            <span className="text-[0.6875rem] text-slate-500">
               {shiftStats.isToday ? 'Today Sales' : 'Net Sales'}
             </span>
             <span className="font-mono font-bold text-navy-900 tabular-nums">
@@ -247,11 +247,11 @@ export const CanteenPosPage: React.FC = () => {
           </div>
           <span className="hidden sm:block h-3.5 w-px bg-slate-200" />
           <div className="flex items-baseline gap-1.5">
-            <span className="text-[11px] text-slate-500">Paid</span>
+            <span className="text-[0.6875rem] text-slate-500">Paid</span>
             <span className="font-mono font-bold text-navy-900 tabular-nums">{shiftStats.count}</span>
           </div>
           <span className="hidden sm:block h-3.5 w-px bg-slate-200" />
-          <div className="flex items-center gap-3 font-mono text-[11px] tabular-nums">
+          <div className="flex items-center gap-3 font-mono text-[0.6875rem] tabular-nums">
             <span className="inline-flex items-center gap-1 text-slate-600">
               <Banknote className="h-3 w-3 text-emerald-600" />
               <strong className="text-navy-900">{formatCurrency(shiftStats.cash)}</strong>
@@ -294,7 +294,7 @@ export const CanteenPosPage: React.FC = () => {
                     >
                       <span>{cat === 'ALL' ? 'All Items' : cat}</span>
                       <span
-                        className={`rounded px-1.5 py-0.5 font-mono text-[10px] leading-none tabular-nums ${
+                        className={`rounded px-1.5 py-0.5 font-mono text-[0.625rem] leading-none tabular-nums ${
                           active ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-500'
                         }`}
                       >
@@ -353,7 +353,7 @@ export const CanteenPosPage: React.FC = () => {
                           <CatIcon className="h-4 w-4" />
                         </div>
                         <div className="flex items-center gap-1.5">
-                          <span className="font-mono text-[10px] font-medium text-slate-400">{p.sku}</span>
+                          <span className="font-mono text-[0.625rem] font-medium text-slate-400">{p.sku}</span>
                           <VegMark veg={p.veg} />
                         </div>
                       </div>
@@ -368,7 +368,7 @@ export const CanteenPosPage: React.FC = () => {
                         <p className="text-sm font-semibold text-navy-900 leading-snug group-hover:text-teal-800 transition-colors">
                           {p.name}
                         </p>
-                        <p className="text-[11px] text-slate-500 mt-0.5">{p.category}</p>
+                        <p className="text-[0.6875rem] text-slate-500 mt-0.5">{p.category}</p>
                       </div>
 
                       <div className="flex items-center justify-between pt-2 border-t border-slate-100">
@@ -386,7 +386,7 @@ export const CanteenPosPage: React.FC = () => {
                             >
                               <Minus className="h-3.5 w-3.5" />
                             </button>
-                            <span className="min-w-[26px] text-center font-mono text-xs font-bold text-navy-900 tabular-nums">
+                            <span className="min-w-[1.625rem] text-center font-mono text-xs font-bold text-navy-900 tabular-nums">
                               {qty}
                             </span>
                             <button
@@ -424,7 +424,7 @@ export const CanteenPosPage: React.FC = () => {
                 <ShoppingBag className="h-4 w-4 text-teal-400 shrink-0" />
                 <span className="text-sm font-semibold truncate">Current Order</span>
                 {itemCount > 0 && (
-                  <span className="rounded-md bg-teal-600 px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums">
+                  <span className="rounded-md bg-teal-600 px-1.5 py-0.5 font-mono text-[0.625rem] font-bold tabular-nums">
                     {itemCount}
                   </span>
                 )}
@@ -439,12 +439,12 @@ export const CanteenPosPage: React.FC = () => {
                       setDiscount(0);
                       setCashTendered('');
                     }}
-                    className="rounded px-1.5 py-1 text-[10px] font-medium text-slate-300 hover:bg-white/10 hover:text-white transition-colors"
+                    className="rounded px-1.5 py-1 text-[0.625rem] font-medium text-slate-300 hover:bg-white/10 hover:text-white transition-colors"
                   >
                     Clear
                   </button>
                 )}
-                <div className="flex items-center gap-0.5 rounded-md bg-white/10 p-0.5 text-[11px]">
+                <div className="flex items-center gap-0.5 rounded-md bg-white/10 p-0.5 text-[0.6875rem]">
                   {(['Dine-In', 'Takeaway'] as const).map((t) => (
                     <button
                       key={t}
@@ -462,14 +462,14 @@ export const CanteenPosPage: React.FC = () => {
             </div>
 
             {/* Cart Items List */}
-            <div className="max-h-[270px] overflow-y-auto divide-y divide-slate-100 px-4">
+            <div className="max-h-[16.875rem] overflow-y-auto divide-y divide-slate-100 px-4">
               {cart.length === 0 ? (
                 <div className="py-12 text-center">
                   <div className="mx-auto mb-2.5 flex h-11 w-11 items-center justify-center rounded-xl bg-slate-100 text-slate-400">
                     <ShoppingBag className="h-5 w-5" />
                   </div>
                   <p className="text-xs font-medium text-slate-600">Order cart is empty</p>
-                  <p className="mt-0.5 text-[11px] text-slate-400">Tap any dish card on the left to add items</p>
+                  <p className="mt-0.5 text-[0.6875rem] text-slate-400">Tap any dish card on the left to add items</p>
                 </div>
               ) : (
                 cart.map(({ product, qty }) => (
@@ -479,7 +479,7 @@ export const CanteenPosPage: React.FC = () => {
                         <VegMark veg={product.veg} />
                         <p className="font-semibold text-navy-900 truncate">{product.name}</p>
                       </div>
-                      <p className="font-mono text-[11px] text-slate-500 mt-0.5">
+                      <p className="font-mono text-[0.6875rem] text-slate-500 mt-0.5">
                         {formatCurrency(product.price)} × {qty} ={' '}
                         <span className="font-semibold text-navy-900">{formatCurrency(product.price * qty)}</span>
                       </p>
@@ -493,7 +493,7 @@ export const CanteenPosPage: React.FC = () => {
                         >
                           <Minus className="h-3 w-3" />
                         </button>
-                        <span className="min-w-[22px] text-center font-mono text-[11px] font-bold text-navy-900 tabular-nums">
+                        <span className="min-w-[1.375rem] text-center font-mono text-[0.6875rem] font-bold text-navy-900 tabular-nums">
                           {qty}
                         </span>
                         <button
@@ -531,7 +531,7 @@ export const CanteenPosPage: React.FC = () => {
                         type="button"
                         onClick={() => applyPctDiscount(pct)}
                         disabled={subtotal === 0}
-                        className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-600 hover:border-teal-600 hover:text-teal-700 disabled:opacity-40"
+                        className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[0.625rem] font-semibold text-slate-600 hover:border-teal-600 hover:text-teal-700 disabled:opacity-40"
                       >
                         {pct}%
                       </button>
@@ -542,7 +542,7 @@ export const CanteenPosPage: React.FC = () => {
                       value={discount || ''}
                       placeholder="₹0"
                       onChange={(e) => setDiscount(Number(e.target.value) || 0)}
-                      className="w-16 rounded-md border border-slate-200 bg-white px-2 py-0.5 text-right font-mono text-[11px] focus:border-teal-600 focus:outline-none"
+                      className="w-16 rounded-md border border-slate-200 bg-white px-2 py-0.5 text-right font-mono text-[0.6875rem] focus:border-teal-600 focus:outline-none"
                     />
                   </div>
                 </div>
@@ -603,7 +603,7 @@ export const CanteenPosPage: React.FC = () => {
               {paymentMode === 'Cash' && total > 0 && (
                 <div className="rounded-lg border border-slate-200 bg-white p-2.5 space-y-2">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-medium text-slate-600">Cash Received</span>
+                    <span className="text-[0.6875rem] font-medium text-slate-600">Cash Received</span>
                     <input
                       type="number"
                       min={0}
@@ -617,7 +617,7 @@ export const CanteenPosPage: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => setCashTendered(String(total))}
-                      className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-700 hover:bg-teal-50 hover:text-teal-700"
+                      className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[0.625rem] font-semibold text-slate-700 hover:bg-teal-50 hover:text-teal-700"
                     >
                       Exact
                     </button>
@@ -626,14 +626,14 @@ export const CanteenPosPage: React.FC = () => {
                         key={amt}
                         type="button"
                         onClick={() => setCashTendered(String(amt))}
-                        className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-700 hover:bg-teal-50 hover:text-teal-700"
+                        className="rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[0.625rem] font-semibold text-slate-700 hover:bg-teal-50 hover:text-teal-700"
                       >
                         ₹{amt}
                       </button>
                     ))}
                   </div>
                   {tenderedNum > 0 && (
-                    <div className="flex justify-between pt-1 border-t border-slate-100 text-[11px] font-semibold">
+                    <div className="flex justify-between pt-1 border-t border-slate-100 text-[0.6875rem] font-semibold">
                       <span className={changeDue >= 0 ? 'text-emerald-700' : 'text-red-600'}>
                         {changeDue >= 0 ? 'Change to Return' : 'Short Amount'}
                       </span>
@@ -666,11 +666,11 @@ export const CanteenPosPage: React.FC = () => {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
             <div className="rounded-xl erp-surface p-3.5 flex items-start justify-between gap-2">
               <div className="min-w-0">
-                <p className="text-[11px] font-medium text-slate-500">Net Paid Sales</p>
+                <p className="text-[0.6875rem] font-medium text-slate-500">Net Paid Sales</p>
                 <p className="font-mono text-lg font-bold text-navy-900 tabular-nums mt-0.5">
                   {formatCurrency(historyStats.totalSales)}
                 </p>
-                <p className="text-[11px] text-emerald-700 font-medium mt-0.5">
+                <p className="text-[0.6875rem] text-emerald-700 font-medium mt-0.5">
                   {historyStats.paidCount} settled receipt{historyStats.paidCount === 1 ? '' : 's'}
                 </p>
               </div>
@@ -681,11 +681,11 @@ export const CanteenPosPage: React.FC = () => {
 
             <div className="rounded-xl erp-surface p-3.5 flex items-start justify-between gap-2">
               <div className="min-w-0">
-                <p className="text-[11px] font-medium text-slate-500">Avg. Order Value</p>
+                <p className="text-[0.6875rem] font-medium text-slate-500">Avg. Order Value</p>
                 <p className="font-mono text-lg font-bold text-navy-900 tabular-nums mt-0.5">
                   {formatCurrency(historyStats.avgOrder)}
                 </p>
-                <p className="text-[11px] text-slate-500 mt-0.5">
+                <p className="text-[0.6875rem] text-slate-500 mt-0.5">
                   Across {historyStats.totalCount} total bills
                 </p>
               </div>
@@ -696,8 +696,8 @@ export const CanteenPosPage: React.FC = () => {
 
             <div className="rounded-xl erp-surface p-3.5 flex items-start justify-between gap-2">
               <div className="min-w-0 flex-1">
-                <p className="text-[11px] font-medium text-slate-500">Collection Split</p>
-                <div className="mt-1.5 flex items-center gap-2 font-mono text-[11px] font-semibold tabular-nums flex-wrap">
+                <p className="text-[0.6875rem] font-medium text-slate-500">Collection Split</p>
+                <div className="mt-1.5 flex items-center gap-2 font-mono text-[0.6875rem] font-semibold tabular-nums flex-wrap">
                   <span className="inline-flex items-center gap-1 text-emerald-700">
                     <Banknote className="h-3 w-3" /> {formatCurrency(historyStats.cash)}
                   </span>
@@ -732,11 +732,11 @@ export const CanteenPosPage: React.FC = () => {
 
             <div className="rounded-xl erp-surface p-3.5 flex items-start justify-between gap-2">
               <div className="min-w-0">
-                <p className="text-[11px] font-medium text-slate-500">Refunds Issued</p>
+                <p className="text-[0.6875rem] font-medium text-slate-500">Refunds Issued</p>
                 <p className="font-mono text-lg font-bold text-red-600 tabular-nums mt-0.5">
                   {formatCurrency(historyStats.refundedTotal)}
                 </p>
-                <p className="text-[11px] text-slate-500 mt-0.5">
+                <p className="text-[0.6875rem] text-slate-500 mt-0.5">
                   {historyStats.refundedCount} refunded order{historyStats.refundedCount === 1 ? '' : 's'}
                 </p>
               </div>
@@ -749,7 +749,7 @@ export const CanteenPosPage: React.FC = () => {
           {/* Filter Chips Row */}
           <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-xl erp-surface px-3.5 py-2.5">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="text-[11px] font-semibold uppercase tracking-wide text-slate-400">Status</span>
+              <span className="text-[0.6875rem] font-semibold uppercase tracking-wide text-slate-400">Status</span>
               <div className="inline-flex items-center rounded-lg bg-slate-100/90 p-0.5 border border-slate-200/70">
                 {([
                   { id: 'ALL', label: 'All', count: historyStats.totalCount },
@@ -762,7 +762,7 @@ export const CanteenPosPage: React.FC = () => {
                       key={st.id}
                       type="button"
                       onClick={() => setStatusFilter(st.id)}
-                      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[11px] font-semibold transition-all ${
+                      className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold transition-all ${
                         active
                           ? 'bg-white text-navy-900 shadow-2xs ring-1 ring-slate-200/80'
                           : 'text-slate-600 hover:text-navy-900'
@@ -770,7 +770,7 @@ export const CanteenPosPage: React.FC = () => {
                     >
                       <span>{st.label}</span>
                       <span
-                        className={`rounded px-1 py-0.2 font-mono text-[10px] leading-tight ${
+                        className={`rounded px-1 py-0.2 font-mono text-[0.625rem] leading-tight ${
                           active ? 'bg-teal-600 text-white' : 'bg-slate-200/70 text-slate-600'
                         }`}
                       >
@@ -797,7 +797,7 @@ export const CanteenPosPage: React.FC = () => {
                       key={m.id}
                       type="button"
                       onClick={() => setModeFilter(m.id)}
-                      className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[11px] font-medium transition-all ${
+                      className={`inline-flex items-center gap-1 rounded-lg border px-2 py-1 text-[0.6875rem] font-medium transition-all ${
                         active
                           ? 'border-teal-500 bg-teal-50 text-teal-800'
                           : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-navy-900'
@@ -819,7 +819,7 @@ export const CanteenPosPage: React.FC = () => {
                     key={t}
                     type="button"
                     onClick={() => setTypeFilter(t)}
-                    className={`rounded-lg border px-2.5 py-1 text-[11px] font-medium transition-all ${
+                    className={`rounded-lg border px-2.5 py-1 text-[0.6875rem] font-medium transition-all ${
                       active
                         ? 'border-navy-900 bg-navy-900 text-white'
                         : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50 hover:text-navy-900'
@@ -837,7 +837,7 @@ export const CanteenPosPage: React.FC = () => {
                     setModeFilter('ALL');
                     setTypeFilter('ALL');
                   }}
-                  className="ml-1 text-[11px] font-semibold text-teal-700 hover:text-teal-800"
+                  className="ml-1 text-[0.6875rem] font-semibold text-teal-700 hover:text-teal-800"
                 >
                   Reset
                 </button>
@@ -867,7 +867,7 @@ export const CanteenPosPage: React.FC = () => {
                     <p className="font-mono text-xs font-bold text-navy-900 group-hover:text-teal-700 transition-colors">
                       {r.receiptNo}
                     </p>
-                    <span className="mt-0.5 inline-flex items-center rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-medium text-slate-500 border border-slate-200/70">
+                    <span className="mt-0.5 inline-flex items-center rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[0.625rem] font-medium text-slate-500 border border-slate-200/70">
                       {r.kotNo}
                     </span>
                   </button>
@@ -884,12 +884,12 @@ export const CanteenPosPage: React.FC = () => {
                     .join(', ');
                   const extra = r.items.length > 2 ? ` +${r.items.length - 2} more` : '';
                   return (
-                    <div className="max-w-[240px]">
+                    <div className="max-w-[15rem]">
                       <p className="text-xs font-medium text-navy-900 truncate" title={r.items.map((i) => `${i.qty}× ${i.name}`).join(', ')}>
                         {preview}
                         {extra && <span className="text-teal-700 font-semibold">{extra}</span>}
                       </p>
-                      <p className="text-[11px] text-slate-400 mt-0.5 font-mono">
+                      <p className="text-[0.6875rem] text-slate-400 mt-0.5 font-mono">
                         {totalQty} item{totalQty === 1 ? '' : 's'}
                       </p>
                     </div>
@@ -904,7 +904,7 @@ export const CanteenPosPage: React.FC = () => {
                 render: (r) => (
                   <div>
                     <p className="font-mono text-xs text-navy-800 whitespace-nowrap">{formatDateTime(r.dateTime)}</p>
-                    <p className="mt-0.5 inline-flex items-center gap-1 text-[11px] text-slate-500">
+                    <p className="mt-0.5 inline-flex items-center gap-1 text-[0.6875rem] text-slate-500">
                       <User className="h-3 w-3 text-slate-400" />
                       {r.operatorName}
                     </p>
@@ -918,7 +918,7 @@ export const CanteenPosPage: React.FC = () => {
                   const isDine = r.orderType === 'Dine-In';
                   return (
                     <span
-                      className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-0.5 text-[11px] font-semibold whitespace-nowrap ${
+                      className={`inline-flex items-center gap-1.5 rounded-md border px-2 py-0.5 text-[0.6875rem] font-semibold whitespace-nowrap ${
                         isDine
                           ? 'bg-amber-50/80 border-amber-200/80 text-amber-800'
                           : 'bg-sky-50/80 border-sky-200/80 text-sky-800'
@@ -942,7 +942,7 @@ export const CanteenPosPage: React.FC = () => {
                       : { cls: 'bg-indigo-50 border-indigo-200/80 text-indigo-700', Icon: CreditCard };
                   const PayIcon = style.Icon;
                   return (
-                    <span className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[11px] font-semibold ${style.cls}`}>
+                    <span className={`inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-[0.6875rem] font-semibold ${style.cls}`}>
                       <PayIcon className="h-3 w-3" />
                       {r.paymentMode}
                     </span>
@@ -957,14 +957,14 @@ export const CanteenPosPage: React.FC = () => {
                 render: (r) => (
                   <div className="text-right">
                     <p
-                      className={`font-mono text-xs sm:text-[13px] font-bold tabular-nums ${
+                      className={`font-mono text-xs sm:text-[0.8125rem] font-bold tabular-nums ${
                         r.status === 'Refunded' ? 'line-through text-slate-400' : 'text-navy-900'
                       }`}
                     >
                       {formatCurrency(r.total)}
                     </p>
                     {r.discount > 0 && (
-                      <p className="font-mono text-[10px] text-emerald-700">Disc. −{formatCurrency(r.discount)}</p>
+                      <p className="font-mono text-[0.625rem] text-emerald-700">Disc. −{formatCurrency(r.discount)}</p>
                     )}
                   </div>
                 ),
@@ -1091,10 +1091,10 @@ export const CanteenPosPage: React.FC = () => {
           <div className="rounded-lg border border-dashed border-slate-300 bg-slate-50/60 p-4 space-y-3 font-mono text-xs">
             <div className="text-center border-b border-dashed border-slate-300 pb-2.5 space-y-0.5">
               <p className="font-bold text-sm text-navy-900">{state.organization.name}</p>
-              <p className="text-[11px] text-slate-500">
+              <p className="text-[0.6875rem] text-slate-500">
                 {receipt.receiptNo} · {receipt.kotNo} · {receipt.orderType}
               </p>
-              <p className="text-[10px] text-slate-400">
+              <p className="text-[0.625rem] text-slate-400">
                 {formatDateTime(receipt.dateTime)} · {receipt.operatorName}
               </p>
             </div>

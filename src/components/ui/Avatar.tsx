@@ -26,8 +26,8 @@ interface AvatarProps {
 }
 
 const SIZE_CLASSES: Record<NonNullable<AvatarProps['size']>, string> = {
-  xs: 'h-7 w-7 text-[10px]',
-  sm: 'h-8 w-8 text-[11px]',
+  xs: 'h-7 w-7 text-[0.625rem]',
+  sm: 'h-8 w-8 text-[0.6875rem]',
   md: 'h-9 w-9 text-xs',
   lg: 'h-12 w-12 text-base',
 };

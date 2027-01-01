@@ -48,10 +48,10 @@ const DONUT_COLORS = ['#18181f', '#b50b76', '#d11a8f', '#d97706', '#dc2626', '#6
 const tooltipStyle = {
   backgroundColor: '#18181f',
   border: 'none',
-  borderRadius: '8px',
+  borderRadius: '0.5rem',
   color: '#f8fafc',
-  fontSize: '12px',
-  padding: '8px 12px',
+  fontSize: '0.75rem',
+  padding: '0.5rem 0.75rem',
   boxShadow: '0 10px 28px rgba(9, 21, 38, 0.3)',
 };
 
@@ -309,17 +309,17 @@ export const DashboardPage: React.FC = () => {
             <h1 className="font-display text-lg font-bold tracking-tight text-navy-900 leading-tight truncate">
               Executive Command Center
             </h1>
-            <p className="text-[11px] font-medium text-slate-500 mt-0.5 truncate">
+            <p className="text-[0.6875rem] font-medium text-slate-500 mt-0.5 truncate">
               <span className="text-teal-700 font-semibold">{activeBranchName}</span> · {today}
             </p>
           </div>
 
           <div className="hidden sm:block h-7 w-px bg-slate-200 shrink-0" aria-hidden="true" />
 
-          <div className="grid grid-cols-3 gap-4 sm:gap-5 min-w-0 sm:w-[330px]">
+          <div className="grid grid-cols-3 gap-4 sm:gap-5 min-w-0 sm:w-[20.625rem]">
             <div>
               <div className="flex items-baseline justify-between gap-1">
-                <span className="text-[10px] font-medium text-slate-500 truncate">Collection</span>
+                <span className="text-[0.625rem] font-medium text-slate-500 truncate">Collection</span>
                 <span className="font-mono text-xs font-bold text-navy-900 tabular-nums">{metrics.collectionRatePct}%</span>
               </div>
               <div className="mt-1 h-1.5 w-full rounded-full bg-slate-100 overflow-hidden">
@@ -328,7 +328,7 @@ export const DashboardPage: React.FC = () => {
             </div>
             <div>
               <div className="flex items-baseline justify-between gap-1">
-                <span className="text-[10px] font-medium text-slate-500 truncate">Attendance</span>
+                <span className="text-[0.625rem] font-medium text-slate-500 truncate">Attendance</span>
                 <span className="font-mono text-xs font-bold text-navy-900 tabular-nums">{metrics.attendanceRatePct}%</span>
               </div>
               <div className="mt-1 h-1.5 w-full rounded-full bg-slate-100 overflow-hidden">
@@ -337,7 +337,7 @@ export const DashboardPage: React.FC = () => {
             </div>
             <div>
               <div className="flex items-baseline justify-between gap-1">
-                <span className="text-[10px] font-medium text-slate-500 truncate">Batch Fill</span>
+                <span className="text-[0.625rem] font-medium text-slate-500 truncate">Batch Fill</span>
                 <span className="font-mono text-xs font-bold text-navy-900 tabular-nums">{metrics.kitchenFillPct}%</span>
               </div>
               <div className="mt-1 h-1.5 w-full rounded-full bg-slate-100 overflow-hidden">
@@ -354,7 +354,7 @@ export const DashboardPage: React.FC = () => {
                 key={tf}
                 type="button"
                 onClick={() => setTimeframe(tf)}
-                className={`rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                className={`rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold transition-colors ${
                   timeframe === tf ? 'bg-white text-navy-900 shadow-2xs ring-1 ring-slate-200/80' : 'text-slate-500 hover:text-navy-900'
                 }`}
               >
@@ -389,7 +389,7 @@ export const DashboardPage: React.FC = () => {
               <p className="mt-1 font-display text-2xl font-bold text-navy-900 tabular-nums">
                 {formatCompactCurrency(metrics.monthlyRevenue)}
               </p>
-              <p className="mt-1 text-[11px] text-slate-500 tabular-nums">
+              <p className="mt-1 text-[0.6875rem] text-slate-500 tabular-nums">
                 Hospitals {formatCompactCurrency(metrics.hospitalRevenue)} · POS {formatCompactCurrency(metrics.posRev)}
               </p>
             </div>
@@ -400,7 +400,7 @@ export const DashboardPage: React.FC = () => {
           <div className="h-10 mt-2">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={sparkRev}>
-                <Area type="monotone" dataKey="v" stroke="#18181f" fill="#18181f" fillOpacity={0.1} strokeWidth={2} isAnimationActive={false} />
+                <Area type="monotone" dataKey="v" stroke="#18181f" fill="#18181f" fillOpacity={0.1} strokeWidth={1.5} isAnimationActive={false} />
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -417,7 +417,7 @@ export const DashboardPage: React.FC = () => {
               <p className="mt-1 font-display text-2xl font-bold text-navy-900 tabular-nums">
                 {formatCompactCurrency(metrics.monthlyExpenses)}
               </p>
-              <p className="mt-1 text-[11px] text-teal-700 font-medium tabular-nums">
+              <p className="mt-1 text-[0.6875rem] text-teal-700 font-medium tabular-nums">
                 Est. Operating Margin: {metrics.netMarginPct}%
               </p>
             </div>
@@ -428,7 +428,7 @@ export const DashboardPage: React.FC = () => {
           <div className="h-10 mt-2">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={sparkExp}>
-                <Area type="monotone" dataKey="v" stroke="#b50b76" fill="#b50b76" fillOpacity={0.13} strokeWidth={2} isAnimationActive={false} />
+                <Area type="monotone" dataKey="v" stroke="#b50b76" fill="#b50b76" fillOpacity={0.13} strokeWidth={1.5} isAnimationActive={false} />
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -445,7 +445,7 @@ export const DashboardPage: React.FC = () => {
               <p className={`mt-1 font-display text-2xl font-bold tabular-nums ${metrics.outstandingPayments > 0 ? 'text-red-700' : 'text-teal-700'}`}>
                 {formatCompactCurrency(metrics.outstandingPayments)}
               </p>
-              <p className="mt-1 text-[11px] text-slate-500 tabular-nums">
+              <p className="mt-1 text-[0.6875rem] text-slate-500 tabular-nums">
                 Collected: {formatCompactCurrency(metrics.totalCollected)} ({metrics.collectionRatePct}%)
               </p>
             </div>
@@ -457,7 +457,7 @@ export const DashboardPage: React.FC = () => {
             <div className="h-2 w-full rounded-full bg-slate-100 overflow-hidden">
               <div className="h-full rounded-full bg-teal-600 transition-all" style={{ width: `${metrics.collectionRatePct}%` }} />
             </div>
-            <div className="mt-1.5 flex justify-between text-[10px] text-slate-500">
+            <div className="mt-1.5 flex justify-between text-[0.625rem] text-slate-500">
               <span>Collected</span>
               <span>Balance Due</span>
             </div>
@@ -475,7 +475,7 @@ export const DashboardPage: React.FC = () => {
               <p className="mt-1 font-display text-2xl font-bold text-navy-900 tabular-nums">
                 {formatCompactCurrency(metrics.inventoryValue)}
               </p>
-              <p className={`mt-1 text-[11px] font-medium tabular-nums ${lowStockItems.length > 0 ? 'text-amber-700' : 'text-emerald-700'}`}>
+              <p className={`mt-1 text-[0.6875rem] font-medium tabular-nums ${lowStockItems.length > 0 ? 'text-amber-700' : 'text-emerald-700'}`}>
                 {lowStockItems.length} low-stock · {expiringSoon.length} expiring soon
               </p>
             </div>
@@ -486,7 +486,7 @@ export const DashboardPage: React.FC = () => {
           <div className="h-10 mt-2">
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={sparkInv}>
-                <Area type="monotone" dataKey="v" stroke="#d97706" fill="#d97706" fillOpacity={0.14} strokeWidth={2} isAnimationActive={false} />
+                <Area type="monotone" dataKey="v" stroke="#d97706" fill="#d97706" fillOpacity={0.14} strokeWidth={1.5} isAnimationActive={false} />
               </AreaChart>
             </ResponsiveContainer>
           </div>
@@ -515,7 +515,7 @@ export const DashboardPage: React.FC = () => {
               className="rounded-lg erp-surface erp-surface-hover px-3 py-2.5 text-left"
             >
               <div className="flex items-center justify-between text-slate-400">
-                <span className="text-[11px] font-medium text-slate-500 truncate">{kpi.label}</span>
+                <span className="text-[0.6875rem] font-medium text-slate-500 truncate">{kpi.label}</span>
                 <Icon className="h-3.5 w-3.5 shrink-0" />
               </div>
               <p className={`mt-1 font-display text-lg font-bold tabular-nums leading-tight ${kpi.tone}`}>
@@ -538,7 +538,7 @@ export const DashboardPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setChartView('revexp')}
-                className={`rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                className={`rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold transition-colors ${
                   chartView === 'revexp' ? 'bg-white text-navy-900 shadow-2xs' : 'text-slate-500'
                 }`}
               >
@@ -547,7 +547,7 @@ export const DashboardPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setChartView('profit')}
-                className={`rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                className={`rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold transition-colors ${
                   chartView === 'profit' ? 'bg-white text-navy-900 shadow-2xs' : 'text-slate-500'
                 }`}
               >
@@ -567,21 +567,21 @@ export const DashboardPage: React.FC = () => {
                     </linearGradient>
                   </defs>
                   <CartesianGrid strokeDasharray="3 3" stroke="#e7e2e8" vertical={false} />
-                  <XAxis dataKey="month" tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} />
-                  <YAxis tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                  <XAxis dataKey="month" tick={{ fontSize: 9, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                  <YAxis tick={{ fontSize: 9, fill: '#64748b' }} axisLine={false} tickLine={false} />
                   <Tooltip contentStyle={tooltipStyle} itemStyle={{ color: '#f8fafc' }} formatter={(v) => [`₹${v} L`, '']} />
-                  <Legend wrapperStyle={{ fontSize: 11 }} />
-                  <Area type="monotone" dataKey="revenue" name="Revenue (₹L)" stroke="#18181f" fill="url(#dashRev)" strokeWidth={2.2} />
-                  <Bar dataKey="expenses" name="Expenses (₹L)" fill="#b50b76" radius={[4, 4, 0, 0]} maxBarSize={26} fillOpacity={0.88} />
-                  <Line type="monotone" dataKey="profit" name="Surplus (₹L)" stroke="#d97706" strokeWidth={2} dot={{ r: 3 }} />
+                  <Legend wrapperStyle={{ fontSize: 9 }} />
+                  <Area type="monotone" dataKey="revenue" name="Revenue (₹L)" stroke="#18181f" fill="url(#dashRev)" strokeWidth={1.65} />
+                  <Bar dataKey="expenses" name="Expenses (₹L)" fill="#b50b76" radius={[3, 3, 0, 0]} maxBarSize={20} fillOpacity={0.88} />
+                  <Line type="monotone" dataKey="profit" name="Surplus (₹L)" stroke="#d97706" strokeWidth={1.5} dot={{ r: 2.25 }} />
                 </ComposedChart>
               ) : (
                 <BarChart data={trendData}>
                   <CartesianGrid strokeDasharray="3 3" stroke="#e7e2e8" vertical={false} />
-                  <XAxis dataKey="month" tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} />
-                  <YAxis tick={{ fontSize: 11, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                  <XAxis dataKey="month" tick={{ fontSize: 9, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                  <YAxis tick={{ fontSize: 9, fill: '#64748b' }} axisLine={false} tickLine={false} />
                   <Tooltip contentStyle={tooltipStyle} itemStyle={{ color: '#f8fafc' }} formatter={(v) => [`₹${v} L`, 'Net Surplus']} />
-                  <Bar dataKey="profit" name="Net Surplus (₹L)" fill="#b50b76" radius={[5, 5, 0, 0]} maxBarSize={36} />
+                  <Bar dataKey="profit" name="Net Surplus (₹L)" fill="#b50b76" radius={[4, 4, 0, 0]} maxBarSize={27} />
                 </BarChart>
               )}
             </ResponsiveContainer>
@@ -600,15 +600,15 @@ export const DashboardPage: React.FC = () => {
           </div>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
-              <BarChart data={branchRows} barGap={4}>
+              <BarChart data={branchRows} barGap={3}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" vertical={false} />
-                <XAxis dataKey="code" tick={{ fontSize: 10, fill: '#64748b' }} axisLine={false} tickLine={false} />
-                <YAxis yAxisId="left" tick={{ fontSize: 10, fill: '#64748b' }} axisLine={false} tickLine={false} />
-                <YAxis yAxisId="right" orientation="right" tick={{ fontSize: 10, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                <XAxis dataKey="code" tick={{ fontSize: 8, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                <YAxis yAxisId="left" tick={{ fontSize: 8, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                <YAxis yAxisId="right" orientation="right" tick={{ fontSize: 8, fill: '#64748b' }} axisLine={false} tickLine={false} />
                 <Tooltip contentStyle={tooltipStyle} itemStyle={{ color: '#f8fafc' }} />
-                <Legend wrapperStyle={{ fontSize: 11 }} />
-                <Bar yAxisId="left" dataKey="revenueL" name="Revenue (₹L)" fill="#18181f" radius={[4, 4, 0, 0]} maxBarSize={22} />
-                <Bar yAxisId="right" dataKey="orders" name="Meals" fill="#b50b76" radius={[4, 4, 0, 0]} maxBarSize={22} />
+                <Legend wrapperStyle={{ fontSize: 9 }} />
+                <Bar yAxisId="left" dataKey="revenueL" name="Revenue (₹L)" fill="#18181f" radius={[3, 3, 0, 0]} maxBarSize={17} />
+                <Bar yAxisId="right" dataKey="orders" name="Meals" fill="#b50b76" radius={[3, 3, 0, 0]} maxBarSize={17} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -619,7 +619,7 @@ export const DashboardPage: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-3.5">
         <section className="rounded-xl erp-surface p-4">
           <h2 className="text-sm font-bold text-navy-900">Attendance Overview</h2>
-          <p className="text-[11px] text-slate-500">Live status breakdown</p>
+          <p className="text-[0.6875rem] text-slate-500">Live status breakdown</p>
           <div className="relative h-48 mt-2">
             {attendanceData.length === 0 ? (
               <div className="flex h-full items-center justify-center text-xs text-slate-400">No records today</div>
@@ -627,15 +627,15 @@ export const DashboardPage: React.FC = () => {
               <>
                 <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center pb-5">
                   <span className="font-display text-lg font-bold text-navy-900 tabular-nums">{metrics.attendanceRatePct}%</span>
-                  <span className="text-[10px] text-slate-500">Present</span>
+                  <span className="text-[0.625rem] text-slate-500">Present</span>
                 </div>
                 <ResponsiveContainer width="100%" height="100%">
                   <PieChart>
-                    <Pie data={attendanceData} dataKey="value" nameKey="name" innerRadius={42} outerRadius={64} paddingAngle={3} stroke="none">
+                    <Pie data={attendanceData} dataKey="value" nameKey="name" innerRadius={32} outerRadius={48} paddingAngle={2} stroke="none">
                       {attendanceData.map((_, idx) => <Cell key={idx} fill={DONUT_COLORS[idx % DONUT_COLORS.length]} />)}
                     </Pie>
                     <Tooltip contentStyle={tooltipStyle} itemStyle={{ color: '#f8fafc' }} />
-                    <Legend wrapperStyle={{ fontSize: 10 }} />
+                    <Legend wrapperStyle={{ fontSize: 8 }} />
                   </PieChart>
                 </ResponsiveContainer>
               </>
@@ -645,17 +645,17 @@ export const DashboardPage: React.FC = () => {
 
         <section className="rounded-xl erp-surface p-4">
           <h2 className="text-sm font-bold text-navy-900">Kitchen Production</h2>
-          <p className="text-[11px] text-slate-500">Planned vs actual servings</p>
+          <p className="text-[0.6875rem] text-slate-500">Planned vs actual servings</p>
           <div className="h-48 mt-2">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={productionData}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" vertical={false} />
-                <XAxis dataKey="batch" tick={{ fontSize: 10, fill: '#64748b' }} axisLine={false} tickLine={false} />
-                <YAxis tick={{ fontSize: 10, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                <XAxis dataKey="batch" tick={{ fontSize: 8, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                <YAxis tick={{ fontSize: 8, fill: '#64748b' }} axisLine={false} tickLine={false} />
                 <Tooltip contentStyle={tooltipStyle} itemStyle={{ color: '#f8fafc' }} />
-                <Legend wrapperStyle={{ fontSize: 10 }} />
-                <Bar dataKey="planned" name="Planned" fill="#94a3b8" radius={[3, 3, 0, 0]} maxBarSize={20} />
-                <Bar dataKey="actual" name="Actual" fill="#b50b76" radius={[3, 3, 0, 0]} maxBarSize={20} />
+                <Legend wrapperStyle={{ fontSize: 8 }} />
+                <Bar dataKey="planned" name="Planned" fill="#94a3b8" radius={[2, 2, 0, 0]} maxBarSize={15} />
+                <Bar dataKey="actual" name="Actual" fill="#b50b76" radius={[2, 2, 0, 0]} maxBarSize={15} />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -663,7 +663,7 @@ export const DashboardPage: React.FC = () => {
 
         <section className="rounded-xl erp-surface p-4">
           <h2 className="text-sm font-bold text-navy-900">Meal Delivery Status</h2>
-          <p className="text-[11px] text-slate-500">Ward dispatch tracker</p>
+          <p className="text-[0.6875rem] text-slate-500">Ward dispatch tracker</p>
           <div className="relative h-48 mt-2">
             {deliveryData.length === 0 ? (
               <div className="flex h-full items-center justify-center text-xs text-slate-400">No deliveries</div>
@@ -671,15 +671,15 @@ export const DashboardPage: React.FC = () => {
               <>
                 <div className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center pb-5">
                   <span className="font-display text-lg font-bold text-navy-900 tabular-nums">{metrics.totalTrays}</span>
-                  <span className="text-[10px] text-slate-500">Trays</span>
+                  <span className="text-[0.625rem] text-slate-500">Trays</span>
                 </div>
                 <ResponsiveContainer width="100%" height="100%">
                   <PieChart>
-                    <Pie data={deliveryData} dataKey="value" nameKey="name" innerRadius={42} outerRadius={64} paddingAngle={3} stroke="none">
+                    <Pie data={deliveryData} dataKey="value" nameKey="name" innerRadius={32} outerRadius={48} paddingAngle={2} stroke="none">
                       {deliveryData.map((_, idx) => <Cell key={idx} fill={DONUT_COLORS[(idx + 1) % DONUT_COLORS.length]} />)}
                     </Pie>
                     <Tooltip contentStyle={tooltipStyle} itemStyle={{ color: '#f8fafc' }} />
-                    <Legend wrapperStyle={{ fontSize: 10 }} />
+                    <Legend wrapperStyle={{ fontSize: 8 }} />
                   </PieChart>
                 </ResponsiveContainer>
               </>
@@ -689,18 +689,18 @@ export const DashboardPage: React.FC = () => {
 
         <section className="rounded-xl erp-surface p-4">
           <h2 className="text-sm font-bold text-navy-900">Expense Breakdown</h2>
-          <p className="text-[11px] text-slate-500">From posted GL vouchers (₹k)</p>
+          <p className="text-[0.6875rem] text-slate-500">From posted GL vouchers (₹k)</p>
           <div className="h-48 mt-2">
             {expenseBreakdown.length === 0 ? (
               <div className="flex h-full items-center justify-center text-xs text-slate-400">No expense vouchers posted</div>
             ) : (
               <ResponsiveContainer width="100%" height="100%">
-                <BarChart data={expenseBreakdown} layout="vertical" margin={{ left: 10 }}>
+                <BarChart data={expenseBreakdown} layout="vertical" margin={{ left: 8 }}>
                   <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" horizontal={false} />
-                  <XAxis type="number" tick={{ fontSize: 10, fill: '#64748b' }} axisLine={false} tickLine={false} />
-                  <YAxis type="category" dataKey="name" width={92} tick={{ fontSize: 10, fill: '#334155' }} axisLine={false} tickLine={false} />
+                  <XAxis type="number" tick={{ fontSize: 8, fill: '#64748b' }} axisLine={false} tickLine={false} />
+                  <YAxis type="category" dataKey="name" width={69} tick={{ fontSize: 8, fill: '#334155' }} axisLine={false} tickLine={false} />
                   <Tooltip contentStyle={tooltipStyle} itemStyle={{ color: '#f8fafc' }} formatter={(v) => [`₹${v}k`, 'Posted']} />
-                  <Bar dataKey="amountK" fill="#18181f" radius={[0, 4, 4, 0]} maxBarSize={16} />
+                  <Bar dataKey="amountK" fill="#18181f" radius={[0, 3, 3, 0]} maxBarSize={12} />
                 </BarChart>
               </ResponsiveContainer>
             )}
@@ -724,7 +724,7 @@ export const DashboardPage: React.FC = () => {
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse text-xs">
             <thead>
-              <tr className="border-b border-slate-200 bg-white text-[11px] font-semibold text-slate-600">
+              <tr className="border-b border-slate-200 bg-white text-[0.6875rem] font-semibold text-slate-600">
                 <th className="px-5 py-2.5">Branch</th>
                 <th className="px-4 py-2.5 text-right">Billed Revenue</th>
                 <th className="px-4 py-2.5 text-right">Meals Scheduled</th>
@@ -744,16 +744,16 @@ export const DashboardPage: React.FC = () => {
                   >
                     <td className="px-5 py-2.5">
                       <p className="font-semibold text-navy-900">{row.name}</p>
-                      <p className="text-[11px] font-mono text-slate-500">{row.code} · {row.city}</p>
+                      <p className="text-[0.6875rem] font-mono text-slate-500">{row.code} · {row.city}</p>
                     </td>
                     <td className="px-4 py-2.5 text-right font-mono font-semibold text-navy-900">{formatCompactCurrency(row.revenue)}</td>
                     <td className="px-4 py-2.5 text-right font-mono">{formatNumber(row.orders)} / {formatNumber(row.capacity)}</td>
-                    <td className="px-4 py-2.5 min-w-[140px]">
+                    <td className="px-4 py-2.5 min-w-[8.75rem]">
                       <div className="flex items-center gap-2">
                         <div className="h-1.5 flex-1 rounded-full bg-slate-100 overflow-hidden">
                           <div className="h-full rounded-full bg-teal-600" style={{ width: `${row.capPct}%` }} />
                         </div>
-                        <span className="font-mono text-[11px] text-slate-600 w-8 text-right">{row.capPct}%</span>
+                        <span className="font-mono text-[0.6875rem] text-slate-600 w-8 text-right">{row.capPct}%</span>
                       </div>
                     </td>
                     <td className="px-4 py-2.5 text-right font-mono">
@@ -778,7 +778,7 @@ export const DashboardPage: React.FC = () => {
               <ClipboardCheck className="h-4 w-4 text-teal-700" />
               <h3 className="text-xs font-bold text-navy-900">Pending Approvals</h3>
             </div>
-            <span className="font-mono text-[11px] font-semibold text-navy-900">
+            <span className="font-mono text-[0.6875rem] font-semibold text-navy-900">
               {pendingMissedPunches.length + pendingPRs.length + pendingDietChanges.length}
             </span>
           </div>
@@ -787,7 +787,7 @@ export const DashboardPage: React.FC = () => {
               <button key={mp.id} type="button" onClick={() => navigate('/hrms')} className="flex w-full items-center justify-between px-4 py-2.5 text-left hover:bg-slate-50">
                 <div className="min-w-0">
                   <p className="font-medium text-navy-900 truncate">Missed Punch · {state.employees.find((e) => e.id === mp.employeeId)?.name}</p>
-                  <p className="text-[11px] text-slate-500 font-mono">{mp.date} · {mp.requestedPunchIn}–{mp.requestedPunchOut}</p>
+                  <p className="text-[0.6875rem] text-slate-500 font-mono">{mp.date} · {mp.requestedPunchIn}–{mp.requestedPunchOut}</p>
                 </div>
                 <StatusText status="Pending" />
               </button>
@@ -796,7 +796,7 @@ export const DashboardPage: React.FC = () => {
               <button key={pr.id} type="button" onClick={() => navigate('/purchase')} className="flex w-full items-center justify-between px-4 py-2.5 text-left hover:bg-slate-50">
                 <div className="min-w-0">
                   <p className="font-medium text-navy-900 truncate">Purchase Req · {pr.prNo}</p>
-                  <p className="text-[11px] text-slate-500 font-mono">Est. {formatCurrency(pr.totalEstimate)}</p>
+                  <p className="text-[0.6875rem] text-slate-500 font-mono">Est. {formatCurrency(pr.totalEstimate)}</p>
                 </div>
                 <StatusText status="Pending" />
               </button>
@@ -805,7 +805,7 @@ export const DashboardPage: React.FC = () => {
               <button key={dc.id} type="button" onClick={() => navigate('/diets')} className="flex w-full items-center justify-between px-4 py-2.5 text-left hover:bg-slate-50">
                 <div className="min-w-0">
                   <p className="font-medium text-navy-900 truncate">Diet Change · {state.patients.find((p) => p.id === dc.patientId)?.name}</p>
-                  <p className="text-[11px] text-slate-500">Effective {dc.effectiveMeal}</p>
+                  <p className="text-[0.6875rem] text-slate-500">Effective {dc.effectiveMeal}</p>
                 </div>
                 <StatusText status="Pending" />
               </button>
@@ -822,7 +822,7 @@ export const DashboardPage: React.FC = () => {
               <AlertTriangle className="h-4 w-4 text-amber-600" />
               <h3 className="text-xs font-bold text-navy-900">Stock &amp; FEFO Expiry Watch</h3>
             </div>
-            <button type="button" onClick={() => navigate('/inventory')} className="text-[11px] font-medium text-teal-700 hover:underline">
+            <button type="button" onClick={() => navigate('/inventory')} className="text-[0.6875rem] font-medium text-teal-700 hover:underline">
               Inventory
             </button>
           </div>
@@ -831,9 +831,9 @@ export const DashboardPage: React.FC = () => {
               <div key={it.id} className="flex items-center justify-between px-4 py-2.5">
                 <div className="min-w-0">
                   <p className="font-medium text-navy-900 truncate">{it.name}</p>
-                  <p className="text-[11px] text-slate-500 font-mono">{it.onHand} / {it.minStockLevel} {it.unit} min</p>
+                  <p className="text-[0.6875rem] text-slate-500 font-mono">{it.onHand} / {it.minStockLevel} {it.unit} min</p>
                 </div>
-                <span className="text-[11px] font-semibold text-amber-700 whitespace-nowrap">Low Stock</span>
+                <span className="text-[0.6875rem] font-semibold text-amber-700 whitespace-nowrap">Low Stock</span>
               </div>
             ))}
             {expiringSoon.slice(0, 2).map((b) => (
@@ -842,10 +842,10 @@ export const DashboardPage: React.FC = () => {
                   <CalendarClock className="h-3.5 w-3.5 text-red-600 shrink-0" />
                   <div className="min-w-0">
                     <p className="font-medium text-navy-900 truncate">{b.itemName} ({b.batchNo})</p>
-                    <p className="text-[11px] text-slate-500 font-mono">Exp: {b.expiryDate}</p>
+                    <p className="text-[0.6875rem] text-slate-500 font-mono">Exp: {b.expiryDate}</p>
                   </div>
                 </div>
-                <span className="text-[11px] font-semibold text-red-700 whitespace-nowrap">{b.daysLeft}d left</span>
+                <span className="text-[0.6875rem] font-semibold text-red-700 whitespace-nowrap">{b.daysLeft}d left</span>
               </div>
             ))}
             {lowStockItems.length === 0 && expiringSoon.length === 0 && (
@@ -860,7 +860,7 @@ export const DashboardPage: React.FC = () => {
               <Receipt className="h-4 w-4 text-navy-700" />
               <h3 className="text-xs font-bold text-navy-900">Receivables Due</h3>
             </div>
-            <button type="button" onClick={() => navigate('/billing')} className="text-[11px] font-medium text-teal-700 hover:underline">
+            <button type="button" onClick={() => navigate('/billing')} className="text-[0.6875rem] font-medium text-teal-700 hover:underline">
               Billing
             </button>
           </div>
@@ -881,7 +881,7 @@ export const DashboardPage: React.FC = () => {
                       {inv.status === 'Overdue' && <FileWarning className="h-3.5 w-3.5 text-red-600 shrink-0" />}
                       <div className="min-w-0">
                         <p className="font-medium text-navy-900 truncate">{inv.invoiceNo} · {hosp?.name}</p>
-                        <p className="text-[11px] text-slate-500 font-mono">
+                        <p className="text-[0.6875rem] text-slate-500 font-mono">
                           Due {inv.dueDate} · Bal {formatCompactCurrency(inv.totalAmount - inv.collectedAmount)}
                         </p>
                       </div>

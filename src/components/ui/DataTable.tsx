@@ -163,7 +163,7 @@ export function DataTable<T extends { id?: string }>({
               </button>
             )}
           </div>
-          <span className="hidden md:inline-flex items-center rounded-md bg-slate-100 px-2 py-1 font-mono text-[11px] font-medium text-slate-600 tabular-nums shrink-0">
+          <span className="hidden md:inline-flex items-center rounded-md bg-slate-100 px-2 py-1 font-mono text-[0.6875rem] font-medium text-slate-600 tabular-nums shrink-0">
             {filtered.length} {filtered.length === 1 ? 'record' : 'records'}
           </span>
         </div>
@@ -204,7 +204,7 @@ export function DataTable<T extends { id?: string }>({
                   <th
                     key={col.key}
                     className={cn(
-                      'px-4 py-2.5 text-[11px] font-semibold uppercase tracking-[0.04em] text-slate-500 whitespace-nowrap',
+                      'px-4 py-2.5 text-[0.6875rem] font-semibold uppercase tracking-[0.04em] text-slate-500 whitespace-nowrap',
                       col.align === 'right' && 'text-right',
                       col.align === 'center' && 'text-center',
                       col.sortable && 'cursor-pointer select-none hover:text-navy-900 transition-colors',
@@ -281,7 +281,7 @@ export function DataTable<T extends { id?: string }>({
                     <td
                       key={col.key}
                       className={cn(
-                        'px-4 py-2.5 text-xs sm:text-[13px] text-slate-700 align-middle',
+                        'px-4 py-2.5 text-xs sm:text-[0.8125rem] text-slate-700 align-middle',
                         col.align === 'right' && 'text-right tabular-nums',
                         col.align === 'center' && 'text-center',
                         col.className
@@ -324,7 +324,7 @@ export function DataTable<T extends { id?: string }>({
               type="button"
               onClick={() => setPage(num)}
               className={cn(
-                'min-w-[26px] rounded-md px-2 py-1 font-mono text-[11px] font-semibold tabular-nums transition-colors',
+                'min-w-[1.625rem] rounded-md px-2 py-1 font-mono text-[0.6875rem] font-semibold tabular-nums transition-colors',
                 num === safePage
                   ? 'bg-navy-900 text-white shadow-2xs'
                   : 'text-slate-600 hover:bg-white hover:text-navy-900 border border-transparent hover:border-slate-200'

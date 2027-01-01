@@ -136,7 +136,7 @@ export const Modal: React.FC<ModalProps> = ({
                 {title}
               </h3>
               {subtitle && (
-                <p className="mt-0.5 text-[11px] sm:text-xs text-slate-500 truncate">
+                <p className="mt-0.5 text-[0.6875rem] sm:text-xs text-slate-500 truncate">
                   {subtitle}
                 </p>
               )}

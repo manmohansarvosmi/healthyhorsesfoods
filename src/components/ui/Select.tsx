@@ -120,7 +120,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
     return (
       <div className="w-full" ref={containerRef}>
         {label && (
-          <label htmlFor={selectId} className="block text-[11px] font-semibold text-navy-800 mb-1.5 tracking-[0.01em]">
+          <label htmlFor={selectId} className="block text-[0.6875rem] font-semibold text-navy-800 mb-1.5 tracking-[0.01em]">
             {label}
           </label>
         )}
@@ -183,7 +183,7 @@ export const Select = React.forwardRef<HTMLSelectElement, SelectProps>(
           {open && (
             <div
               role="listbox"
-              className="absolute left-0 right-0 top-full z-50 mt-1.5 min-w-[180px] max-h-60 overflow-y-auto rounded-xl border border-slate-200/90 bg-white p-1 shadow-[0_12px_32px_-8px_rgba(15,34,61,0.18),0_2px_6px_rgba(15,34,61,0.06)]"
+              className="absolute left-0 right-0 top-full z-50 mt-1.5 min-w-[11.25rem] max-h-60 overflow-y-auto rounded-xl border border-slate-200/90 bg-white p-1 shadow-[0_12px_32px_-8px_rgba(15,34,61,0.18),0_2px_6px_rgba(15,34,61,0.06)]"
             >
               {options.map((opt, idx) => {
                 const isSelected = opt.value === currentValue;

@@ -216,7 +216,7 @@ export const InventoryPage: React.FC = () => {
             },
             { key: 'balanceAfter', header: 'On-Hand Bal', align: 'right', render: (r) => <span className="font-mono">{r.balanceAfter}</span> },
             { key: 'referenceNo', header: 'Ref No.', render: (r) => <span className="font-mono text-xs">{r.referenceNo}</span> },
-            { key: 'remarks', header: 'Remarks', className: 'max-w-[200px] truncate' },
+            { key: 'remarks', header: 'Remarks', className: 'max-w-[12.5rem] truncate' },
           ]}
         />
       )}

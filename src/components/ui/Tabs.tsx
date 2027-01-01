@@ -46,7 +46,7 @@ export const Tabs: React.FC<TabsProps> = ({ tabs, activeTab, onChange, className
             {typeof tab.count === 'number' && (
               <span
                 className={cn(
-                  'inline-flex min-w-[18px] items-center justify-center rounded-md px-1.5 py-0.5 font-mono text-[10px] font-semibold tabular-nums leading-none',
+                  'inline-flex min-w-[1.125rem] items-center justify-center rounded-md px-1.5 py-0.5 font-mono text-[0.625rem] font-semibold tabular-nums leading-none',
                   active
                     ? 'bg-teal-600 text-white'
                     : 'bg-slate-200/90 text-slate-600'

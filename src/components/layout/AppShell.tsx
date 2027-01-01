@@ -213,7 +213,7 @@ export const AppShell: React.FC = () => {
                 <p className="font-display text-sm font-bold text-navy-900 tracking-tight truncate whitespace-nowrap leading-tight">
                   Healthy Horse
                 </p>
-                <p className="text-[10.5px] font-semibold text-teal-600 truncate whitespace-nowrap leading-tight">
+                <p className="text-[0.65625rem] font-semibold text-teal-600 truncate whitespace-nowrap leading-tight">
                   Hospital Food ERP
                 </p>
               </div>
@@ -298,7 +298,7 @@ export const AppShell: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => toggleGroup(group)}
-                    className="flex w-full items-center justify-between px-2 mb-1 text-[10px] font-bold uppercase tracking-[0.07em] text-slate-400 hover:text-navy-900 transition-colors"
+                    className="flex w-full items-center justify-between px-2 mb-1 text-[0.625rem] font-bold uppercase tracking-[0.07em] text-slate-400 hover:text-navy-900 transition-colors"
                   >
                     <span>{group}</span>
                     <ChevronDown
@@ -350,7 +350,7 @@ export const AppShell: React.FC = () => {
                                     : 'text-slate-400 group-hover:bg-white group-hover:text-teal-600 group-hover:shadow-2xs'
                                 )}
                               >
-                                <Icon className="h-[15px] w-[15px]" />
+                                <Icon className="h-[0.9375rem] w-[0.9375rem]" />
                               </span>
 
                               {!compact && (
@@ -359,7 +359,7 @@ export const AppShell: React.FC = () => {
                                   {badge > 0 ? (
                                     <span
                                       className={cn(
-                                        'inline-flex min-w-[18px] items-center justify-center rounded-md px-1.5 py-0.5 font-mono text-[10px] font-bold tabular-nums leading-none',
+                                        'inline-flex min-w-[1.125rem] items-center justify-center rounded-md px-1.5 py-0.5 font-mono text-[0.625rem] font-bold tabular-nums leading-none',
                                         item.key === 'notifications'
                                           ? 'bg-teal-600 text-white'
                                           : 'bg-teal-100 text-teal-800'
@@ -401,18 +401,18 @@ export const AppShell: React.FC = () => {
               type="button"
               onClick={logout}
               title={`Sign out (${user.name})`}
-              className="flex h-9 w-9 items-center justify-center rounded-full bg-teal-50 border border-teal-200 font-display text-[11px] font-bold text-teal-700 hover:bg-teal-100 transition-colors"
+              className="flex h-9 w-9 items-center justify-center rounded-full bg-teal-50 border border-teal-200 font-display text-[0.6875rem] font-bold text-teal-700 hover:bg-teal-100 transition-colors"
             >
               {getInitials(user.name)}
             </button>
           ) : (
             <div className="flex items-center gap-2.5 rounded-xl border border-[#ece6ed] bg-[#faf8fa] px-2.5 py-2">
-              <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-50 border border-teal-200 font-display text-[11px] font-bold text-teal-700">
+              <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-teal-50 border border-teal-200 font-display text-[0.6875rem] font-bold text-teal-700">
                 {getInitials(user.name)}
               </div>
               <div className="min-w-0 flex-1">
                 <p className="text-xs font-semibold text-navy-900 truncate leading-tight">{user.name}</p>
-                <p className="text-[10.5px] text-slate-500 truncate leading-tight mt-0.5">{ROLE_LABELS[user.role]}</p>
+                <p className="text-[0.65625rem] text-slate-500 truncate leading-tight mt-0.5">{ROLE_LABELS[user.role]}</p>
               </div>
               <button
                 type="button"
@@ -436,7 +436,7 @@ export const AppShell: React.FC = () => {
       <aside
         className={cn(
           'hidden lg:fixed lg:inset-y-0 lg:left-0 lg:z-30 lg:block transition-[width] duration-200 ease-out',
-          sidebarCollapsed ? 'lg:w-[72px]' : 'lg:w-64'
+          sidebarCollapsed ? 'lg:w-[4.5rem]' : 'lg:w-64'
         )}
       >
         {renderSidebar(false)}
@@ -454,7 +454,7 @@ export const AppShell: React.FC = () => {
       <div
         className={cn(
           'flex flex-1 flex-col min-w-0 transition-[padding] duration-200 ease-out',
-          sidebarCollapsed ? 'lg:pl-[72px]' : 'lg:pl-64'
+          sidebarCollapsed ? 'lg:pl-[4.5rem]' : 'lg:pl-64'
         )}
       >
         {/* Sticky Topbar */}
@@ -479,8 +479,8 @@ export const AppShell: React.FC = () => {
                 value={selectedBranchId}
                 onChange={(val) => setSelectedBranchId(val)}
                 disabled={!canAll}
-                className="w-[185px] sm:w-[235px]"
-                menuClassName="w-[290px]"
+                className="w-[11.5625rem] sm:w-[14.6875rem]"
+                menuClassName="w-[18.125rem]"
                 ariaLabel="Select branch"
                 options={[
                   ...(canAll
@@ -535,7 +535,7 @@ export const AppShell: React.FC = () => {
                 type="date"
                 value={dateFilter}
                 onChange={(e) => setDateFilter(e.target.value)}
-                className="w-[116px] bg-transparent text-xs font-medium text-slate-700 focus:outline-none tabular-nums"
+                className="w-[7.25rem] bg-transparent text-xs font-medium text-slate-700 focus:outline-none tabular-nums"
                 aria-label="Global date filter"
               />
             </div>
@@ -553,7 +553,7 @@ export const AppShell: React.FC = () => {
               >
                 <Bell className="h-4 w-4" />
                 {unreadCount > 0 && (
-                  <span className="absolute -top-0.5 -right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-teal-600 px-1 font-mono text-[10px] font-semibold text-white tabular-nums">
+                  <span className="absolute -top-0.5 -right-0.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-teal-600 px-1 font-mono text-[0.625rem] font-semibold text-white tabular-nums">
                     {unreadCount}
                   </span>
                 )}
@@ -589,7 +589,7 @@ export const AppShell: React.FC = () => {
                         )}
                       >
                         <p className="text-xs font-medium text-slate-900">{n.title}</p>
-                        <p className="mt-0.5 text-[11px] text-slate-500 line-clamp-2">{n.message}</p>
+                        <p className="mt-0.5 text-[0.6875rem] text-slate-500 line-clamp-2">{n.message}</p>
                       </button>
                     ))}
                   </div>
@@ -607,14 +607,14 @@ export const AppShell: React.FC = () => {
                 }}
                 className="flex items-center gap-2 rounded-md border border-slate-200 bg-white px-2.5 py-1.5 text-left hover:bg-slate-50"
               >
-                <div className="flex h-6 w-6 items-center justify-center rounded-full bg-navy-900 text-[10px] font-bold text-white shrink-0">
+                <div className="flex h-6 w-6 items-center justify-center rounded-full bg-navy-900 text-[0.625rem] font-bold text-white shrink-0">
                   {getInitials(user.name)}
                 </div>
                 <div className="hidden sm:block min-w-0">
-                  <p className="text-xs font-medium text-navy-900 truncate max-w-[110px] leading-tight">
+                  <p className="text-xs font-medium text-navy-900 truncate max-w-[6.875rem] leading-tight">
                     {user.name}
                   </p>
-                  <p className="text-[10px] text-slate-500 truncate max-w-[110px] leading-tight">
+                  <p className="text-[0.625rem] text-slate-500 truncate max-w-[6.875rem] leading-tight">
                     {ROLE_LABELS[user.role]}
                   </p>
                 </div>
@@ -625,10 +625,10 @@ export const AppShell: React.FC = () => {
                 <div className="absolute right-0 top-full mt-2 w-60 rounded-lg border border-slate-200 bg-white shadow-lg z-50 py-1.5">
                   <div className="px-3.5 py-2 border-b border-slate-100">
                     <p className="text-xs font-semibold text-navy-900 truncate">{user.name}</p>
-                    <p className="text-[11px] text-slate-500 truncate">{user.email}</p>
+                    <p className="text-[0.6875rem] text-slate-500 truncate">{user.email}</p>
                   </div>
                   <div className="px-3.5 py-2 border-b border-slate-100">
-                    <label htmlFor="role-switch" className="block text-[11px] font-medium text-slate-500 mb-1">
+                    <label htmlFor="role-switch" className="block text-[0.6875rem] font-medium text-slate-500 mb-1">
                       Preview Active Role
                     </label>
                     <Dropdown
@@ -636,7 +636,7 @@ export const AppShell: React.FC = () => {
                       value={user.role}
                       align="right"
                       className="w-full"
-                      menuClassName="w-[220px]"
+                      menuClassName="w-[13.75rem]"
                       onChange={(val) => {
                         switchRole(val as UserRole);
                         setProfileOpen(false);

@@ -188,7 +188,7 @@ export const HrmsPage: React.FC = () => {
       header: 'Code',
       sortable: true,
       render: (r) => (
-        <span className="inline-flex items-center rounded-md border border-slate-200/80 bg-slate-50 px-2 py-0.5 font-mono text-[11px] font-semibold text-navy-700">
+        <span className="inline-flex items-center rounded-md border border-slate-200/80 bg-slate-50 px-2 py-0.5 font-mono text-[0.6875rem] font-semibold text-navy-700">
           {r.empCode}
         </span>
       ),
@@ -205,10 +205,10 @@ export const HrmsPage: React.FC = () => {
         >
           <Avatar name={r.name} size="md" />
           <div className="min-w-0">
-            <p className="font-semibold text-navy-900 group-hover:text-teal-700 text-xs sm:text-[13px] truncate leading-tight transition-colors">
+            <p className="font-semibold text-navy-900 group-hover:text-teal-700 text-xs sm:text-[0.8125rem] truncate leading-tight transition-colors">
               {r.name}
             </p>
-            <p className="text-[11px] text-slate-500 truncate mt-0.5">{r.email}</p>
+            <p className="text-[0.6875rem] text-slate-500 truncate mt-0.5">{r.email}</p>
           </div>
         </button>
       ),
@@ -221,7 +221,7 @@ export const HrmsPage: React.FC = () => {
         return (
           <div>
             <p className="text-xs font-medium text-navy-900">{ROLE_LABELS[r.role]}</p>
-            <p className="text-[11px] text-slate-500 mt-0.5">{dept}</p>
+            <p className="text-[0.6875rem] text-slate-500 mt-0.5">{dept}</p>
           </div>
         );
       },
@@ -233,7 +233,7 @@ export const HrmsPage: React.FC = () => {
       render: (r) => {
         const code = state.branches.find((b) => b.id === r.branchId)?.code || r.branchId;
         return (
-          <span className="inline-flex items-center rounded-md bg-teal-50/80 px-2 py-0.5 font-mono text-[11px] font-semibold text-teal-700 border border-teal-200/60">
+          <span className="inline-flex items-center rounded-md bg-teal-50/80 px-2 py-0.5 font-mono text-[0.6875rem] font-semibold text-teal-700 border border-teal-200/60">
             {code}
           </span>
         );
@@ -354,8 +354,8 @@ export const HrmsPage: React.FC = () => {
                     <div className="flex items-center gap-2.5 min-w-0">
                       <Avatar name={e?.name || r.employeeId} size="sm" />
                       <div className="min-w-0">
-                        <p className="font-semibold text-navy-900 text-xs sm:text-[13px] truncate">{e?.name || r.employeeId}</p>
-                        <p className="text-[11px] font-mono text-slate-500">{e?.empCode}</p>
+                        <p className="font-semibold text-navy-900 text-xs sm:text-[0.8125rem] truncate">{e?.name || r.employeeId}</p>
+                        <p className="text-[0.6875rem] font-mono text-slate-500">{e?.empCode}</p>
                       </div>
                     </div>
                   );
@@ -384,7 +384,7 @@ export const HrmsPage: React.FC = () => {
                         type="button"
                         onClick={() => punchAttendance(r.employeeId, 'in')}
                         disabled={Boolean(r.punchIn)}
-                        className={`rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors whitespace-nowrap ${
+                        className={`rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold transition-colors whitespace-nowrap ${
                           r.punchIn
                             ? 'text-slate-400 cursor-not-allowed'
                             : 'bg-teal-600 text-white shadow-2xs hover:bg-teal-700'
@@ -395,7 +395,7 @@ export const HrmsPage: React.FC = () => {
                       <button
                         type="button"
                         onClick={() => punchAttendance(r.employeeId, 'out')}
-                        className={`rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors whitespace-nowrap ${
+                        className={`rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold transition-colors whitespace-nowrap ${
                           r.punchIn && !r.punchOut
                             ? 'bg-navy-900 text-white shadow-2xs hover:bg-navy-800'
                             : 'text-slate-600 hover:bg-white hover:text-navy-900'
@@ -466,7 +466,7 @@ export const HrmsPage: React.FC = () => {
                   </span>
                 ),
               },
-              { key: 'reason', header: 'Reason', className: 'max-w-[220px] truncate' },
+              { key: 'reason', header: 'Reason', className: 'max-w-[13.75rem] truncate' },
               { key: 'status', header: 'Status', render: (r) => <StatusText status={r.status} /> },
               {
                 key: 'actions',

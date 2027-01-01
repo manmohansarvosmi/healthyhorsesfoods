@@ -180,7 +180,7 @@ export const ShiftTimeline: React.FC = () => {
                   </span>
                   <div className="min-w-0">
                     <p className="text-xs font-bold text-navy-900 truncate">{shift.name.split(' (')[0]}</p>
-                    <p className="font-mono text-[11px] text-slate-500 tabular-nums">
+                    <p className="font-mono text-[0.6875rem] text-slate-500 tabular-nums">
                       {shift.startTime} – {shift.endTime} ({formatDuration(shift.startTime, shift.endTime)})
                     </p>
                   </div>
@@ -189,7 +189,7 @@ export const ShiftTimeline: React.FC = () => {
                   {onDutyCount}
                 </span>
               </div>
-              <div className="mt-2.5 flex items-center justify-between text-[11px] border-t border-slate-100 pt-2">
+              <div className="mt-2.5 flex items-center justify-between text-[0.6875rem] border-t border-slate-100 pt-2">
                 <span className="text-slate-500">{totalAssigned} assigned total</span>
                 <span className="font-mono font-semibold text-teal-700 tabular-nums">
                   {presentCount} present
@@ -208,14 +208,14 @@ export const ShiftTimeline: React.FC = () => {
               </span>
               <div>
                 <p className="text-xs font-bold text-navy-900">Coverage · {DAY_SHORT[selectedDay]}</p>
-                <p className="text-[11px] text-slate-500">{selectedDay} roster status</p>
+                <p className="text-[0.6875rem] text-slate-500">{selectedDay} roster status</p>
               </div>
             </div>
             <span className="font-display text-lg font-bold text-teal-700 tabular-nums">
               {branchEmployees.length - offTodayCount}
             </span>
           </div>
-          <div className="mt-2.5 flex items-center justify-between text-[11px] border-t border-slate-100 pt-2">
+          <div className="mt-2.5 flex items-center justify-between text-[0.6875rem] border-t border-slate-100 pt-2">
             <span className="text-slate-500">Scheduled on duty</span>
             <span className="font-mono font-semibold text-amber-700 tabular-nums">
               {offTodayCount} weekly off
@@ -293,7 +293,7 @@ export const ShiftTimeline: React.FC = () => {
             <button
               type="button"
               onClick={() => setViewMode('timeline')}
-              className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+              className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold transition-colors ${
                 viewMode === 'timeline' ? 'bg-white text-navy-900 shadow-2xs ring-1 ring-slate-200/80' : 'text-slate-500 hover:text-navy-900'
               }`}
             >
@@ -303,7 +303,7 @@ export const ShiftTimeline: React.FC = () => {
             <button
               type="button"
               onClick={() => setViewMode('weekly')}
-              className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+              className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold transition-colors ${
                 viewMode === 'weekly' ? 'bg-white text-navy-900 shadow-2xs ring-1 ring-slate-200/80' : 'text-slate-500 hover:text-navy-900'
               }`}
             >
@@ -318,9 +318,9 @@ export const ShiftTimeline: React.FC = () => {
       {viewMode === 'timeline' && (
         <div className="rounded-xl erp-surface overflow-hidden">
           <div className="overflow-x-auto">
-            <div className="min-w-[920px]">
+            <div className="min-w-[57.5rem]">
               {/* Ruler Header */}
-              <div className="grid grid-cols-[230px_1fr_168px] border-b border-slate-200 bg-slate-50/90 text-[11px] font-semibold text-slate-500">
+              <div className="grid grid-cols-[14.375rem_1fr_10.5rem] border-b border-slate-200 bg-slate-50/90 text-[0.6875rem] font-semibold text-slate-500">
                 <div className="px-4 py-2.5 flex items-center gap-1.5 border-r border-slate-200/70">
                   <Users className="h-3.5 w-3.5 text-slate-400" />
                   <span>Employee &amp; Dept</span>
@@ -334,7 +334,7 @@ export const ShiftTimeline: React.FC = () => {
                         <span
                           key={hr}
                           style={{ left: `${left}%` }}
-                          className="absolute -translate-x-1/2 font-mono text-[10px] font-semibold text-slate-500 tabular-nums"
+                          className="absolute -translate-x-1/2 font-mono text-[0.625rem] font-semibold text-slate-500 tabular-nums"
                         >
                           {String(hr).padStart(2, '0')}:00
                         </span>
@@ -385,14 +385,14 @@ export const ShiftTimeline: React.FC = () => {
                     return (
                       <div
                         key={emp.id}
-                        className={`grid grid-cols-[230px_1fr_168px] items-center transition-colors hover:bg-teal-50/35 ${
+                        className={`grid grid-cols-[14.375rem_1fr_10.5rem] items-center transition-colors hover:bg-teal-50/35 ${
                           rowIdx % 2 === 1 ? 'bg-slate-50/30' : 'bg-white'
                         }`}
                       >
                         {/* Employee Cell */}
                         <div className="px-4 py-2.5 flex items-center gap-2.5 border-r border-slate-100 min-w-0">
                           <span
-                            className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border font-display text-[11px] font-bold ${
+                            className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full border font-display text-[0.6875rem] font-bold ${
                               isWeeklyOff ? 'bg-slate-100 text-slate-400 border-slate-200' : visual.avatar
                             }`}
                           >
@@ -400,7 +400,7 @@ export const ShiftTimeline: React.FC = () => {
                           </span>
                           <div className="min-w-0">
                             <p className="text-xs font-semibold text-navy-900 truncate">{emp.name}</p>
-                            <p className="text-[10px] text-slate-500 truncate">
+                            <p className="text-[0.625rem] text-slate-500 truncate">
                               <span className="font-mono">{emp.empCode}</span> · {dept?.code || 'DEPT'}
                             </p>
                           </div>
@@ -433,14 +433,14 @@ export const ShiftTimeline: React.FC = () => {
                           {/* Shift Bar or Weekly Off */}
                           <div className="relative w-full h-8">
                             {isWeeklyOff ? (
-                              <div className="flex h-full w-full items-center justify-center rounded-lg border border-dashed border-slate-300 bg-slate-50/90 text-[11px] font-semibold text-slate-400 tracking-wide uppercase">
+                              <div className="flex h-full w-full items-center justify-center rounded-lg border border-dashed border-slate-300 bg-slate-50/90 text-[0.6875rem] font-semibold text-slate-400 tracking-wide uppercase">
                                 Weekly Off ({DAY_SHORT[selectedDay]})
                               </div>
                             ) : (
                               <div
                                 style={{ left: `${leftPct}%`, width: `${widthPct}%` }}
                                 title={`${emp.name} · ${shift?.name} (${shift?.startTime}–${shift?.endTime})`}
-                                className={`absolute top-0 bottom-0 flex items-center justify-between gap-2 rounded-lg px-2.5 text-[11px] font-semibold transition-all duration-200 ${visual.bar}`}
+                                className={`absolute top-0 bottom-0 flex items-center justify-between gap-2 rounded-lg px-2.5 text-[0.6875rem] font-semibold transition-all duration-200 ${visual.bar}`}
                               >
                                 <span className="flex items-center gap-1.5 min-w-0 truncate">
                                   <ShiftIcon className="h-3.5 w-3.5 shrink-0 opacity-90" />
@@ -449,7 +449,7 @@ export const ShiftTimeline: React.FC = () => {
                                   </span>
                                 </span>
                                 <span className="flex items-center gap-1.5 shrink-0">
-                                  <span className="hidden sm:inline font-mono text-[10px] opacity-85">
+                                  <span className="hidden sm:inline font-mono text-[0.625rem] opacity-85">
                                     {shift ? formatDuration(shift.startTime, shift.endTime) : ''}
                                   </span>
                                   <span
@@ -468,7 +468,7 @@ export const ShiftTimeline: React.FC = () => {
                             value={emp.shiftId}
                             align="right"
                             className="w-full"
-                            menuClassName="w-[235px]"
+                            menuClassName="w-[14.6875rem]"
                             onChange={(nextShiftId) => handleReassignShift(emp, nextShiftId)}
                             options={shiftOptions}
                           />
@@ -482,7 +482,7 @@ export const ShiftTimeline: React.FC = () => {
           </div>
 
           {/* Legend Strip */}
-          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200/80 bg-slate-50/50 px-4 py-2 text-[11px] text-slate-600">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-200/80 bg-slate-50/50 px-4 py-2 text-[0.6875rem] text-slate-600">
             <div className="flex flex-wrap items-center gap-4">
               {shiftStats.map(({ shift, visual }) => (
                 <span key={shift.id} className="inline-flex items-center gap-1.5">
@@ -499,7 +499,7 @@ export const ShiftTimeline: React.FC = () => {
               </span>
             </div>
             {showNowLine && (
-              <span className="inline-flex items-center gap-1.5 font-mono text-[10px] font-semibold text-teal-700">
+              <span className="inline-flex items-center gap-1.5 font-mono text-[0.625rem] font-semibold text-teal-700">
                 <span className="h-3 w-0.5 bg-teal-600 rounded-full" />
                 NOW {nowLabel}
               </span>
@@ -512,10 +512,10 @@ export const ShiftTimeline: React.FC = () => {
       {viewMode === 'weekly' && (
         <div className="rounded-xl erp-surface overflow-hidden">
           <div className="overflow-x-auto">
-            <table className="w-full border-collapse text-left min-w-[820px]">
+            <table className="w-full border-collapse text-left min-w-[51.25rem]">
               <thead>
-                <tr className="border-b border-slate-200 bg-slate-50/90 text-[11px] font-semibold uppercase tracking-wide text-slate-500">
-                  <th className="px-4 py-2.5 w-[220px]">Employee</th>
+                <tr className="border-b border-slate-200 bg-slate-50/90 text-[0.6875rem] font-semibold uppercase tracking-wide text-slate-500">
+                  <th className="px-4 py-2.5 w-[13.75rem]">Employee</th>
                   {DAYS.map((day) => {
                     const isTodayDay = day === getTodayDayName();
                     return (
@@ -545,12 +545,12 @@ export const ShiftTimeline: React.FC = () => {
                     >
                       <td className="px-4 py-2.5">
                         <div className="flex items-center gap-2.5">
-                          <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border font-display text-[10px] font-bold ${visual.avatar}`}>
+                          <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border font-display text-[0.625rem] font-bold ${visual.avatar}`}>
                             {getInitials(emp.name)}
                           </span>
                           <div className="min-w-0">
                             <p className="text-xs font-semibold text-navy-900 truncate">{emp.name}</p>
-                            <p className="text-[10px] text-slate-500 font-mono">{emp.empCode} · {dept?.code}</p>
+                            <p className="text-[0.625rem] text-slate-500 font-mono">{emp.empCode} · {dept?.code}</p>
                           </div>
                         </div>
                       </td>
@@ -563,12 +563,12 @@ export const ShiftTimeline: React.FC = () => {
                             className={`px-2 py-2 text-center ${isTodayDay ? 'bg-teal-50/30' : ''}`}
                           >
                             {isOff ? (
-                              <span className="inline-flex items-center justify-center rounded-md border border-dashed border-slate-300 bg-slate-50 px-2 py-1 text-[10px] font-semibold text-slate-400">
+                              <span className="inline-flex items-center justify-center rounded-md border border-dashed border-slate-300 bg-slate-50 px-2 py-1 text-[0.625rem] font-semibold text-slate-400">
                                 OFF
                               </span>
                             ) : (
                               <span
-                                className={`inline-flex items-center justify-center rounded-md border px-2 py-1 font-mono text-[10px] font-semibold tabular-nums ${visual.chip}`}
+                                className={`inline-flex items-center justify-center rounded-md border px-2 py-1 font-mono text-[0.625rem] font-semibold tabular-nums ${visual.chip}`}
                                 title={`${shift?.name}`}
                               >
                                 {shift?.startTime}

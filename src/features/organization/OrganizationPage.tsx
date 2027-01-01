@@ -96,7 +96,7 @@ export const OrganizationPage: React.FC = () => {
               <Building2 className="h-4 w-4 shrink-0 mt-0.5 text-teal-400" />
               <div className="min-w-0">
                 <p className="text-xs font-semibold truncate">{state.organization.name}</p>
-                <p className="text-[11px] text-slate-300">Head Office · {state.organization.city}</p>
+                <p className="text-[0.6875rem] text-slate-300">Head Office · {state.organization.city}</p>
               </div>
             </div>
             <div className="ml-4 space-y-2 border-l border-slate-200 pl-3">
@@ -106,9 +106,9 @@ export const OrganizationPage: React.FC = () => {
                   <div key={b.id} className="rounded-md border border-slate-200 p-2.5 text-xs">
                     <div className="flex items-center justify-between gap-2">
                       <span className="font-semibold text-navy-900 truncate">{b.name}</span>
-                      <span className="font-mono text-[11px] text-slate-500">{b.code}</span>
+                      <span className="font-mono text-[0.6875rem] text-slate-500">{b.code}</span>
                     </div>
-                    <p className="mt-1 flex items-center gap-1 text-[11px] text-slate-500">
+                    <p className="mt-1 flex items-center gap-1 text-[0.6875rem] text-slate-500">
                       <MapPin className="h-3 w-3 shrink-0" />
                       {b.city} · {staffCount} staff · {formatNumber(b.kitchenCapacityMealsPerDay)} meals/day
                     </p>

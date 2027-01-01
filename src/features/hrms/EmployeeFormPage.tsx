@@ -211,7 +211,7 @@ export const EmployeeFormPage: React.FC = () => {
               </span>
               <div>
                 <h2 className="text-xs sm:text-sm font-bold text-navy-900">Personal &amp; Contact Information</h2>
-                <p className="text-[11px] text-slate-500">Basic identity, login email, contact number, and joining date</p>
+                <p className="text-[0.6875rem] text-slate-500">Basic identity, login email, contact number, and joining date</p>
               </div>
             </div>
 
@@ -229,7 +229,7 @@ export const EmployeeFormPage: React.FC = () => {
                     type="button"
                     title="Generate new employee code"
                     onClick={() => setValue('empCode', `NC-${Math.floor(7000 + Math.random() * 2999)}`)}
-                    className="mb-[1px] flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 hover:bg-teal-50 hover:text-teal-700 hover:border-teal-200 transition-colors"
+                    className="mb-[1px] flex h-[2.375rem] w-[2.375rem] shrink-0 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 hover:bg-teal-50 hover:text-teal-700 hover:border-teal-200 transition-colors"
                   >
                     <RefreshCw className="h-3.5 w-3.5" />
                   </button>
@@ -290,7 +290,7 @@ export const EmployeeFormPage: React.FC = () => {
               </span>
               <div>
                 <h2 className="text-xs sm:text-sm font-bold text-navy-900">Branch, Role &amp; Shift Assignment</h2>
-                <p className="text-[11px] text-slate-500">Work location, department, ERP permission role, and weekly schedule</p>
+                <p className="text-[0.6875rem] text-slate-500">Work location, department, ERP permission role, and weekly schedule</p>
               </div>
             </div>
 
@@ -377,7 +377,7 @@ export const EmployeeFormPage: React.FC = () => {
               </span>
               <div>
                 <h2 className="text-xs sm:text-sm font-bold text-navy-900">Salary Structure &amp; Statutory Compliance</h2>
-                <p className="text-[11px] text-slate-500">Monthly CTC earnings and automatic PF / ESI deduction flags</p>
+                <p className="text-[0.6875rem] text-slate-500">Monthly CTC earnings and automatic PF / ESI deduction flags</p>
               </div>
             </div>
 
@@ -431,7 +431,7 @@ export const EmployeeFormPage: React.FC = () => {
                     </span>
                     <div className="min-w-0">
                       <p className="text-xs font-semibold text-navy-900">Provident Fund (PF) Applicable</p>
-                      <p className="text-[11px] text-slate-500">12% of Basic (capped at ₹1,800/mo)</p>
+                      <p className="text-[0.6875rem] text-slate-500">12% of Basic (capped at ₹1,800/mo)</p>
                     </div>
                   </div>
                   <span className="font-mono text-xs font-bold text-navy-900 shrink-0 tabular-nums">
@@ -463,7 +463,7 @@ export const EmployeeFormPage: React.FC = () => {
                     </span>
                     <div className="min-w-0">
                       <p className="text-xs font-semibold text-navy-900">ESI Deduction Applicable</p>
-                      <p className="text-[11px] text-slate-500">0.75% of Gross (when Gross ≤ ₹21,000)</p>
+                      <p className="text-[0.6875rem] text-slate-500">0.75% of Gross (when Gross ≤ ₹21,000)</p>
                     </div>
                   </div>
                   <span className="font-mono text-xs font-bold text-navy-900 shrink-0 tabular-nums">
@@ -482,7 +482,7 @@ export const EmployeeFormPage: React.FC = () => {
               </span>
               <div>
                 <h2 className="text-xs sm:text-sm font-bold text-navy-900">Bank &amp; Payroll Payout Details</h2>
-                <p className="text-[11px] text-slate-500">Direct salary transfer bank account and branch IFSC code</p>
+                <p className="text-[0.6875rem] text-slate-500">Direct salary transfer bank account and branch IFSC code</p>
               </div>
             </div>
 
@@ -517,10 +517,10 @@ export const EmployeeFormPage: React.FC = () => {
                 <p className="font-display text-sm font-bold text-navy-900 truncate">
                   {watched.name?.trim() || 'New Employee Name'}
                 </p>
-                <p className="font-mono text-[11px] font-semibold text-teal-700 mt-0.5">
+                <p className="font-mono text-[0.6875rem] font-semibold text-teal-700 mt-0.5">
                   {watched.empCode || 'NC-0000'}
                 </p>
-                <p className="text-[11px] text-slate-500 truncate mt-0.5">
+                <p className="text-[0.6875rem] text-slate-500 truncate mt-0.5">
                   {selectedDesig?.name || 'Designation'} · {selectedDept?.code || 'DEPT'}
                 </p>
               </div>
@@ -532,7 +532,7 @@ export const EmployeeFormPage: React.FC = () => {
                   <GitBranch className="h-3.5 w-3.5 text-slate-400" />
                   Branch
                 </span>
-                <span className="font-medium text-navy-900 truncate max-w-[180px]">
+                <span className="font-medium text-navy-900 truncate max-w-[11.25rem]">
                   {selectedBranch ? `${selectedBranch.code} · ${selectedBranch.city}` : '—'}
                 </span>
               </div>
@@ -541,7 +541,7 @@ export const EmployeeFormPage: React.FC = () => {
                   <Clock className="h-3.5 w-3.5 text-slate-400" />
                   Shift
                 </span>
-                <span className="font-mono text-[11px] font-medium text-navy-900">
+                <span className="font-mono text-[0.6875rem] font-medium text-navy-900">
                   {selectedShift ? `${selectedShift.startTime}–${selectedShift.endTime}` : '—'}
                 </span>
               </div>

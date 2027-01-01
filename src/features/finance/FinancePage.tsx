@@ -136,9 +136,9 @@ export const FinancePage: React.FC = () => {
           exportFilename="general_ledger_vouchers"
           exportTitle="Double-Entry Journal Register"
           columns={[
-            { key: 'voucherNo', header: 'Voucher No.', render: (r) => <div><p className="font-mono text-xs font-medium text-navy-900">{r.voucherNo}</p><p className="text-[11px] text-slate-500">{r.voucherType}</p></div> },
+            { key: 'voucherNo', header: 'Voucher No.', render: (r) => <div><p className="font-mono text-xs font-medium text-navy-900">{r.voucherNo}</p><p className="text-[0.6875rem] text-slate-500">{r.voucherType}</p></div> },
             { key: 'date', header: 'Date', render: (r) => <span className="font-mono text-xs">{r.date}</span> },
-            { key: 'narration', header: 'Narration / Ref', render: (r) => <div><p className="text-xs text-slate-800">{r.narration}</p>{r.referenceKey && <p className="font-mono text-[10px] text-slate-400">Ref: {r.referenceKey}</p>}</div> },
+            { key: 'narration', header: 'Narration / Ref', render: (r) => <div><p className="text-xs text-slate-800">{r.narration}</p>{r.referenceKey && <p className="font-mono text-[0.625rem] text-slate-400">Ref: {r.referenceKey}</p>}</div> },
             {
               key: 'debit',
               header: 'Total Debit',
@@ -338,7 +338,7 @@ export const FinancePage: React.FC = () => {
                   <Dropdown
                     value={line.accountId}
                     className="w-full"
-                    menuClassName="w-[290px]"
+                    menuClassName="w-[18.125rem]"
                     onChange={(val) => setLines((prev) => prev.map((l, i) => (i === idx ? { ...l, accountId: val } : l)))}
                     options={state.accounts.map((a) => ({
                       value: a.id,

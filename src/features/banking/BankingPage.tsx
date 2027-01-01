@@ -67,7 +67,7 @@ export const BankingPage: React.FC = () => {
         columns={[
           { key: 'date', header: 'Date', render: (r) => <span className="font-mono text-xs">{r.date}</span> },
           { key: 'type', header: 'Mode' },
-          { key: 'counterparty', header: 'Counterparty', render: (r) => <div><p className="text-xs font-medium text-navy-900">{r.counterparty}</p><p className="text-[11px] text-slate-500">{r.notes}</p></div> },
+          { key: 'counterparty', header: 'Counterparty', render: (r) => <div><p className="text-xs font-medium text-navy-900">{r.counterparty}</p><p className="text-[0.6875rem] text-slate-500">{r.notes}</p></div> },
           { key: 'referenceNo', header: 'Ref / Cheque', render: (r) => <span className="font-mono text-xs">{r.chequeNo ? `CHQ ${r.chequeNo}` : r.referenceNo}</span> },
           {
             key: 'amount',

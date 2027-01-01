@@ -75,7 +75,7 @@ export const SettingsPage: React.FC = () => {
             </div>
             <div>
               <p className="text-slate-500 mb-1">Bearer Token Preview</p>
-              <p className="rounded bg-slate-50 border border-slate-200 p-2 font-mono text-[10px] break-all text-slate-600">
+              <p className="rounded bg-slate-50 border border-slate-200 p-2 font-mono text-[0.625rem] break-all text-slate-600">
                 {user?.token.slice(0, 120)}...
               </p>
             </div>

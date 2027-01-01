@@ -14,7 +14,7 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
     return (
       <div className="w-full">
         {label && (
-          <label htmlFor={inputId} className="block text-[11px] font-semibold text-navy-800 mb-1.5 tracking-[0.01em]">
+          <label htmlFor={inputId} className="block text-[0.6875rem] font-semibold text-navy-800 mb-1.5 tracking-[0.01em]">
             {label}
           </label>
         )}
@@ -36,8 +36,8 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
             {...props}
           />
         </div>
-        {error && <p className="mt-1 text-[11px] font-medium text-red-600">{error}</p>}
-        {!error && hint && <p className="mt-1 text-[11px] text-slate-500">{hint}</p>}
+        {error && <p className="mt-1 text-[0.6875rem] font-medium text-red-600">{error}</p>}
+        {!error && hint && <p className="mt-1 text-[0.6875rem] text-slate-500">{hint}</p>}
       </div>
     );
   }

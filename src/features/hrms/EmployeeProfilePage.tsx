@@ -279,10 +279,10 @@ export const EmployeeProfilePage: React.FC = () => {
                 <h2 className="font-display text-lg sm:text-xl font-bold text-navy-900 tracking-tight truncate">
                   {employee.name}
                 </h2>
-                <span className="inline-flex items-center rounded-md border border-slate-200/90 bg-white px-2 py-0.5 font-mono text-[11px] font-semibold text-navy-700 shadow-2xs">
+                <span className="inline-flex items-center rounded-md border border-slate-200/90 bg-white px-2 py-0.5 font-mono text-[0.6875rem] font-semibold text-navy-700 shadow-2xs">
                   {employee.empCode}
                 </span>
-                <span className="inline-flex items-center rounded-md border border-teal-200/80 bg-teal-50 px-2 py-0.5 font-mono text-[11px] font-semibold text-teal-700">
+                <span className="inline-flex items-center rounded-md border border-teal-200/80 bg-teal-50 px-2 py-0.5 font-mono text-[0.6875rem] font-semibold text-teal-700">
                   {branch?.code || employee.branchId}
                 </span>
                 <StatusText status={employee.status} className="ml-1" />
@@ -372,11 +372,11 @@ export const EmployeeProfilePage: React.FC = () => {
         <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 divide-x divide-slate-200/80 border-t border-slate-200/80 bg-white">
           <div className="p-3.5 sm:p-4 flex items-start justify-between gap-2">
             <div className="min-w-0">
-              <p className="text-[11px] font-medium text-slate-500">Monthly Gross CTC</p>
+              <p className="text-[0.6875rem] font-medium text-slate-500">Monthly Gross CTC</p>
               <p className="font-mono text-base sm:text-lg font-bold text-navy-900 tabular-nums mt-0.5">
                 {formatCurrency(grossSalary)}
               </p>
-              <p className="text-[11px] text-slate-500 mt-0.5">
+              <p className="text-[0.6875rem] text-slate-500 mt-0.5">
                 {employee.pfApplicable ? 'PF On' : 'PF Off'} · {employee.esiApplicable ? 'ESI On' : 'ESI Off'}
               </p>
             </div>
@@ -387,11 +387,11 @@ export const EmployeeProfilePage: React.FC = () => {
 
           <div className="p-3.5 sm:p-4 flex items-start justify-between gap-2">
             <div className="min-w-0">
-              <p className="text-[11px] font-medium text-slate-500">Est. Net Take-Home</p>
+              <p className="text-[0.6875rem] font-medium text-slate-500">Est. Net Take-Home</p>
               <p className="font-mono text-base sm:text-lg font-bold text-teal-700 tabular-nums mt-0.5">
                 {formatCurrency(netEstimated)}
               </p>
-              <p className="text-[11px] text-slate-500 mt-0.5 font-mono">
+              <p className="text-[0.6875rem] text-slate-500 mt-0.5 font-mono">
                 Ded. −{formatCurrency(pfDeduction + esiDeduction)}/mo
               </p>
             </div>
@@ -402,11 +402,11 @@ export const EmployeeProfilePage: React.FC = () => {
 
           <div className="p-3.5 sm:p-4 flex items-start justify-between gap-2">
             <div className="min-w-0">
-              <p className="text-[11px] font-medium text-slate-500">Attendance Logged</p>
+              <p className="text-[0.6875rem] font-medium text-slate-500">Attendance Logged</p>
               <p className="font-mono text-base sm:text-lg font-bold text-navy-900 tabular-nums mt-0.5">
                 {presentCount} <span className="text-xs font-medium text-slate-400">/ {empAttendance.length} days</span>
               </p>
-              <p className="text-[11px] text-emerald-700 font-medium mt-0.5">
+              <p className="text-[0.6875rem] text-emerald-700 font-medium mt-0.5">
                 {totalOt.toFixed(1)} hrs overtime
               </p>
             </div>
@@ -417,11 +417,11 @@ export const EmployeeProfilePage: React.FC = () => {
 
           <div className="p-3.5 sm:p-4 flex items-start justify-between gap-2">
             <div className="min-w-0">
-              <p className="text-[11px] font-medium text-slate-500">Leaves &amp; Advances</p>
+              <p className="text-[0.6875rem] font-medium text-slate-500">Leaves &amp; Advances</p>
               <p className="font-mono text-base sm:text-lg font-bold text-navy-900 tabular-nums mt-0.5">
                 {formatCurrency(activeAdvanceBalance)}
               </p>
-              <p className="text-[11px] text-slate-500 mt-0.5">
+              <p className="text-[0.6875rem] text-slate-500 mt-0.5">
                 {pendingLeaves} pending leave{pendingLeaves === 1 ? '' : 's'} · {employee.documents.length} doc{employee.documents.length === 1 ? '' : 's'}
               </p>
             </div>
@@ -459,7 +459,7 @@ export const EmployeeProfilePage: React.FC = () => {
                   </span>
                   <div>
                     <h3 className="text-xs sm:text-sm font-bold text-navy-900">Personal &amp; Contact Information</h3>
-                    <p className="text-[11px] text-slate-500">Identity, work email, contact phone, and employment timeline</p>
+                    <p className="text-[0.6875rem] text-slate-500">Identity, work email, contact phone, and employment timeline</p>
                   </div>
                 </div>
                 <Button variant="ghost" size="sm" onClick={() => navigate(`/hrms/employees/${employee.id}/edit`)}>
@@ -469,27 +469,27 @@ export const EmployeeProfilePage: React.FC = () => {
               </div>
               <div className="p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
                 <div>
-                  <p className="text-[11px] text-slate-500">Employee Code</p>
+                  <p className="text-[0.6875rem] text-slate-500">Employee Code</p>
                   <p className="font-mono font-semibold text-navy-900 mt-1">{employee.empCode}</p>
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500">Full Name</p>
+                  <p className="text-[0.6875rem] text-slate-500">Full Name</p>
                   <p className="font-semibold text-navy-900 mt-1">{employee.name}</p>
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500">Status</p>
+                  <p className="text-[0.6875rem] text-slate-500">Status</p>
                   <div className="mt-1"><StatusText status={employee.status} /></div>
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500">Official Email</p>
+                  <p className="text-[0.6875rem] text-slate-500">Official Email</p>
                   <p className="font-medium text-navy-900 mt-1 break-all">{employee.email}</p>
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500">Mobile Number</p>
+                  <p className="text-[0.6875rem] text-slate-500">Mobile Number</p>
                   <p className="font-mono font-medium text-navy-900 mt-1">{employee.phone}</p>
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500">Date of Joining</p>
+                  <p className="text-[0.6875rem] text-slate-500">Date of Joining</p>
                   <p className="font-mono font-medium text-navy-900 mt-1">
                     {employee.joinDate} <span className="font-sans text-slate-500">({getTenureLabel(employee.joinDate)})</span>
                   </p>
@@ -505,36 +505,36 @@ export const EmployeeProfilePage: React.FC = () => {
                 </span>
                 <div>
                   <h3 className="text-xs sm:text-sm font-bold text-navy-900">Organization, Role &amp; Shift Roster</h3>
-                  <p className="text-[11px] text-slate-500">Serving branch location, department head, and daily duty schedule</p>
+                  <p className="text-[0.6875rem] text-slate-500">Serving branch location, department head, and daily duty schedule</p>
                 </div>
               </div>
               <div className="p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs">
                 <div>
-                  <p className="text-[11px] text-slate-500 inline-flex items-center gap-1"><GitBranch className="h-3 w-3" /> Branch</p>
+                  <p className="text-[0.6875rem] text-slate-500 inline-flex items-center gap-1"><GitBranch className="h-3 w-3" /> Branch</p>
                   <p className="font-semibold text-navy-900 mt-1">{branch ? `${branch.code} — ${branch.name}` : employee.branchId}</p>
-                  {branch && <p className="text-[11px] text-slate-500 mt-0.5 inline-flex items-center gap-1"><MapPin className="h-3 w-3" />{branch.city}, {branch.state}</p>}
+                  {branch && <p className="text-[0.6875rem] text-slate-500 mt-0.5 inline-flex items-center gap-1"><MapPin className="h-3 w-3" />{branch.city}, {branch.state}</p>}
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500 inline-flex items-center gap-1"><Briefcase className="h-3 w-3" /> Department</p>
+                  <p className="text-[0.6875rem] text-slate-500 inline-flex items-center gap-1"><Briefcase className="h-3 w-3" /> Department</p>
                   <p className="font-semibold text-navy-900 mt-1">{dept?.name || '—'}</p>
-                  {dept && <p className="text-[11px] text-slate-500 mt-0.5">Head: {dept.headName}</p>}
+                  {dept && <p className="text-[0.6875rem] text-slate-500 mt-0.5">Head: {dept.headName}</p>}
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500 inline-flex items-center gap-1"><BadgeCheck className="h-3 w-3" /> Designation</p>
+                  <p className="text-[0.6875rem] text-slate-500 inline-flex items-center gap-1"><BadgeCheck className="h-3 w-3" /> Designation</p>
                   <p className="font-semibold text-navy-900 mt-1">{desig?.name || '—'}</p>
-                  {desig && <p className="text-[11px] text-slate-500 mt-0.5 font-mono">Grade: {desig.grade}</p>}
+                  {desig && <p className="text-[0.6875rem] text-slate-500 mt-0.5 font-mono">Grade: {desig.grade}</p>}
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500 inline-flex items-center gap-1"><ShieldCheck className="h-3 w-3" /> ERP Access Role</p>
+                  <p className="text-[0.6875rem] text-slate-500 inline-flex items-center gap-1"><ShieldCheck className="h-3 w-3" /> ERP Access Role</p>
                   <p className="font-semibold text-teal-700 mt-1">{ROLE_LABELS[employee.role]}</p>
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500 inline-flex items-center gap-1"><Clock className="h-3 w-3" /> Assigned Shift</p>
+                  <p className="text-[0.6875rem] text-slate-500 inline-flex items-center gap-1"><Clock className="h-3 w-3" /> Assigned Shift</p>
                   <p className="font-semibold text-navy-900 mt-1">{shift?.name || '—'}</p>
-                  {shift && <p className="text-[11px] text-slate-500 mt-0.5 font-mono">{shift.startTime}–{shift.endTime} · Grace {shift.graceMinutes}m</p>}
+                  {shift && <p className="text-[0.6875rem] text-slate-500 mt-0.5 font-mono">{shift.startTime}–{shift.endTime} · Grace {shift.graceMinutes}m</p>}
                 </div>
                 <div>
-                  <p className="text-[11px] text-slate-500 inline-flex items-center gap-1"><CalendarOff className="h-3 w-3" /> Weekly Off</p>
+                  <p className="text-[0.6875rem] text-slate-500 inline-flex items-center gap-1"><CalendarOff className="h-3 w-3" /> Weekly Off</p>
                   <p className="font-semibold text-navy-900 mt-1">{employee.weeklyOff}</p>
                 </div>
               </div>
@@ -549,7 +549,7 @@ export const EmployeeProfilePage: React.FC = () => {
                   </span>
                   <div>
                     <h3 className="text-xs sm:text-sm font-bold text-navy-900">KYC &amp; Compliance Documents</h3>
-                    <p className="text-[11px] text-slate-500">{employee.documents.length} verified record{employee.documents.length === 1 ? '' : 's'} on file</p>
+                    <p className="text-[0.6875rem] text-slate-500">{employee.documents.length} verified record{employee.documents.length === 1 ? '' : 's'} on file</p>
                   </div>
                 </div>
                 <Button variant="outline" size="sm" onClick={() => setDocModal(true)}>
@@ -575,7 +575,7 @@ export const EmployeeProfilePage: React.FC = () => {
                           </span>
                           <div className="min-w-0 flex-1">
                             <p className="text-xs font-semibold text-navy-900 truncate">{doc.title}</p>
-                            <p className="text-[11px] text-slate-500 truncate">
+                            <p className="text-[0.6875rem] text-slate-500 truncate">
                               {doc.type} · <span className="font-mono">{doc.referenceNo}</span>
                             </p>
                           </div>
@@ -598,7 +598,7 @@ export const EmployeeProfilePage: React.FC = () => {
                 </span>
                 <div>
                   <h3 className="text-xs sm:text-sm font-bold text-navy-900">Compensation &amp; Statutory Breakdown</h3>
-                  <p className="text-[11px] text-slate-500">Monthly earnings structure &amp; automatic deductions</p>
+                  <p className="text-[0.6875rem] text-slate-500">Monthly earnings structure &amp; automatic deductions</p>
                 </div>
               </div>
               <div className="p-4 space-y-3.5 text-xs">
@@ -609,7 +609,7 @@ export const EmployeeProfilePage: React.FC = () => {
                     <div className="bg-teal-600 h-full" style={{ width: `${hraPct}%` }} title={`HRA ${hraPct}%`} />
                     <div className="bg-amber-500 h-full" style={{ width: `${allowPct}%` }} title={`Allowances ${allowPct}%`} />
                   </div>
-                  <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-[0.6875rem] text-slate-500">
                     <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-navy-900" /> Basic ({basicPct}%)</span>
                     <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-teal-600" /> HRA ({hraPct}%)</span>
                     <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-amber-500" /> Allowances ({allowPct}%)</span>
@@ -667,7 +667,7 @@ export const EmployeeProfilePage: React.FC = () => {
                 <div className="flex items-baseline justify-between rounded-lg bg-teal-50 border border-teal-200/80 px-3.5 py-2.5">
                   <div>
                     <p className="text-xs font-bold text-teal-900">Est. Net Take-Home</p>
-                    <p className="text-[10px] text-teal-700/80">Annual CTC approx. {formatCurrency(grossSalary * 12)}</p>
+                    <p className="text-[0.625rem] text-teal-700/80">Annual CTC approx. {formatCurrency(grossSalary * 12)}</p>
                   </div>
                   <span className="font-mono text-base font-bold text-teal-800 tabular-nums">
                     {formatCurrency(netEstimated)}
@@ -684,13 +684,13 @@ export const EmployeeProfilePage: React.FC = () => {
                 </span>
                 <div>
                   <h3 className="text-xs sm:text-sm font-bold text-navy-900">Bank &amp; Payroll Payout Account</h3>
-                  <p className="text-[11px] text-slate-500">Direct NEFT/IMPS salary transfer details</p>
+                  <p className="text-[0.6875rem] text-slate-500">Direct NEFT/IMPS salary transfer details</p>
                 </div>
               </div>
               <div className="p-4 space-y-3 text-xs">
                 <div className="flex items-center justify-between gap-2 rounded-lg border border-slate-200/80 bg-slate-50/50 px-3 py-2.5">
                   <div className="min-w-0">
-                    <p className="text-[11px] text-slate-500 inline-flex items-center gap-1"><CreditCard className="h-3 w-3" /> Account Number</p>
+                    <p className="text-[0.6875rem] text-slate-500 inline-flex items-center gap-1"><CreditCard className="h-3 w-3" /> Account Number</p>
                     <p className="font-mono text-sm font-semibold text-navy-900 mt-0.5 tracking-wide">
                       {showAccount ? employee.bankAccountNo : maskedAccount}
                     </p>
@@ -717,7 +717,7 @@ export const EmployeeProfilePage: React.FC = () => {
 
                 <div className="flex items-center justify-between gap-2 rounded-lg border border-slate-200/80 bg-slate-50/50 px-3 py-2.5">
                   <div>
-                    <p className="text-[11px] text-slate-500">IFSC Code</p>
+                    <p className="text-[0.6875rem] text-slate-500">IFSC Code</p>
                     <p className="font-mono text-sm font-semibold text-navy-900 mt-0.5">{employee.ifsc}</p>
                   </div>
                   <button
@@ -731,11 +731,11 @@ export const EmployeeProfilePage: React.FC = () => {
                 </div>
 
                 <div className="pt-2 border-t border-slate-100 flex items-center justify-between">
-                  <span className="text-[11px] text-slate-500">Danger Zone</span>
+                  <span className="text-[0.6875rem] text-slate-500">Danger Zone</span>
                   <button
                     type="button"
                     onClick={() => setConfirmDelete(true)}
-                    className="inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-[11px] font-semibold text-red-600 hover:bg-red-50 transition-colors"
+                    className="inline-flex items-center gap-1 rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold text-red-600 hover:bg-red-50 transition-colors"
                   >
                     <Trash2 className="h-3.5 w-3.5" />
                     Remove Employee
@@ -806,7 +806,7 @@ export const EmployeeProfilePage: React.FC = () => {
                 { key: 'type', header: 'Type', render: (r) => <span className="font-medium text-navy-900">{r.type}</span> },
                 { key: 'fromDate', header: 'Period', render: (r) => <span className="font-mono text-xs">{r.fromDate} → {r.toDate}</span> },
                 { key: 'days', header: 'Days', align: 'right', render: (r) => <span className="font-mono">{r.days}</span> },
-                { key: 'reason', header: 'Reason', className: 'max-w-[180px] truncate' },
+                { key: 'reason', header: 'Reason', className: 'max-w-[11.25rem] truncate' },
                 { key: 'status', header: 'Status', render: (r) => <StatusText status={r.status} /> },
               ]}
             />
@@ -914,7 +914,7 @@ export const EmployeeProfilePage: React.FC = () => {
                         <Trash2 className="h-3.5 w-3.5" />
                       </button>
                     </div>
-                    <div className="flex items-center justify-between pt-2.5 border-t border-slate-100 text-[11px]">
+                    <div className="flex items-center justify-between pt-2.5 border-t border-slate-100 text-[0.6875rem]">
                       <span className="font-mono font-semibold text-navy-700 bg-slate-50 border border-slate-200/80 rounded px-2 py-0.5">
                         {doc.referenceNo}
                       </span>

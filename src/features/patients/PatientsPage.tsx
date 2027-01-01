@@ -154,7 +154,7 @@ export const PatientsPage: React.FC = () => {
   };
 
   const columns: ColumnDef<Patient>[] = [
-    { key: 'mrn', header: 'MRN / HMS ID', render: (r) => <div><p className="font-mono text-xs font-medium text-navy-900">{r.mrn}</p><p className="font-mono text-[11px] text-slate-500">{r.hmsPatientId}</p></div> },
+    { key: 'mrn', header: 'MRN / HMS ID', render: (r) => <div><p className="font-mono text-xs font-medium text-navy-900">{r.mrn}</p><p className="font-mono text-[0.6875rem] text-slate-500">{r.hmsPatientId}</p></div> },
     {
       key: 'name',
       header: 'Patient',
@@ -174,7 +174,7 @@ export const PatientsPage: React.FC = () => {
         return (
           <div>
             <p className="text-xs text-slate-800">{h?.name || r.hospitalId}</p>
-            <p className="text-[11px] text-slate-500">Ward {r.ward} · Bed {r.bedNo}</p>
+            <p className="text-[0.6875rem] text-slate-500">Ward {r.ward} · Bed {r.bedNo}</p>
           </div>
         );
       },
@@ -187,7 +187,7 @@ export const PatientsPage: React.FC = () => {
         return (
           <div>
             <p className="text-xs font-medium text-teal-700">{dt?.name || r.dietTypeId}</p>
-            <p className="text-[11px] text-slate-500 truncate max-w-[200px]">
+            <p className="text-[0.6875rem] text-slate-500 truncate max-w-[12.5rem]">
               {r.restrictions.length > 0 ? r.restrictions.join(', ') : 'No restrictions'}
             </p>
           </div>
@@ -465,25 +465,25 @@ export const PatientsPage: React.FC = () => {
           <div className="space-y-4 text-xs">
             <div className="grid grid-cols-2 gap-3">
               <div className="rounded-xl border border-slate-200/80 bg-slate-50/50 p-3">
-                <p className="inline-flex items-center gap-1 text-[11px] text-slate-500">
+                <p className="inline-flex items-center gap-1 text-[0.6875rem] text-slate-500">
                   <BedDouble className="h-3 w-3" /> Ward / Bed
                 </p>
                 <p className="font-semibold text-navy-900 mt-1">{viewing.ward} · Bed {viewing.bedNo}</p>
               </div>
               <div className="rounded-xl border border-slate-200/80 bg-slate-50/50 p-3">
-                <p className="inline-flex items-center gap-1 text-[11px] text-slate-500">
+                <p className="inline-flex items-center gap-1 text-[0.6875rem] text-slate-500">
                   <Stethoscope className="h-3 w-3" /> Attending Doctor
                 </p>
                 <p className="font-semibold text-navy-900 mt-1">{viewing.attendingDoctor}</p>
               </div>
               <div className="rounded-xl border border-slate-200/80 bg-slate-50/50 p-3">
-                <p className="inline-flex items-center gap-1 text-[11px] text-slate-500">
+                <p className="inline-flex items-center gap-1 text-[0.6875rem] text-slate-500">
                   <Calendar className="h-3 w-3" /> Admission Date
                 </p>
                 <p className="font-mono font-semibold text-navy-900 mt-1">{viewing.admissionDate}</p>
               </div>
               <div className="rounded-xl border border-teal-200/70 bg-teal-50/50 p-3">
-                <p className="inline-flex items-center gap-1 text-[11px] text-teal-700">
+                <p className="inline-flex items-center gap-1 text-[0.6875rem] text-teal-700">
                   <Utensils className="h-3 w-3" /> Assigned Diet
                 </p>
                 <p className="font-semibold text-teal-800 mt-1">
@@ -493,13 +493,13 @@ export const PatientsPage: React.FC = () => {
             </div>
 
             <div className="space-y-2">
-              <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-600">
+              <p className="inline-flex items-center gap-1.5 text-[0.6875rem] font-semibold text-slate-600">
                 <Ban className="h-3.5 w-3.5 text-amber-600" /> Dietary Restrictions
               </p>
               {viewing.restrictions.length ? (
                 <div className="flex flex-wrap gap-1.5">
                   {viewing.restrictions.map((item) => (
-                    <span key={item} className="rounded-lg border border-amber-200 bg-amber-50 px-2.5 py-1 text-[11px] font-semibold text-amber-800">
+                    <span key={item} className="rounded-lg border border-amber-200 bg-amber-50 px-2.5 py-1 text-[0.6875rem] font-semibold text-amber-800">
                       {item}
                     </span>
                   ))}
@@ -510,13 +510,13 @@ export const PatientsPage: React.FC = () => {
             </div>
 
             <div className="space-y-2">
-              <p className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-600">
+              <p className="inline-flex items-center gap-1.5 text-[0.6875rem] font-semibold text-slate-600">
                 <ShieldAlert className="h-3.5 w-3.5 text-red-600" /> Allergies
               </p>
               {viewing.allergies.length ? (
                 <div className="flex flex-wrap gap-1.5">
                   {viewing.allergies.map((item) => (
-                    <span key={item} className="rounded-lg border border-red-200 bg-red-50 px-2.5 py-1 text-[11px] font-semibold text-red-700">
+                    <span key={item} className="rounded-lg border border-red-200 bg-red-50 px-2.5 py-1 text-[0.6875rem] font-semibold text-red-700">
                       {item}
                     </span>
                   ))}
@@ -527,7 +527,7 @@ export const PatientsPage: React.FC = () => {
             </div>
 
             <div className="rounded-xl border border-slate-200/80 bg-slate-50/50 p-3">
-              <p className="inline-flex items-center gap-1 text-[11px] text-slate-500">
+              <p className="inline-flex items-center gap-1 text-[0.6875rem] text-slate-500">
                 <FileText className="h-3 w-3" /> Kitchen Instructions
               </p>
               <p className="mt-1 text-slate-700 leading-relaxed">{viewing.specialInstructions || 'No special kitchen notes.'}</p>

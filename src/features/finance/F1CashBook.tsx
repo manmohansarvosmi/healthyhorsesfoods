@@ -382,11 +382,11 @@ export const F1CashBook: React.FC = () => {
               <h2 className="font-display text-sm sm:text-base font-bold text-navy-900 tracking-tight uppercase">
                 F1 Cash Book &amp; Collection Report
               </h2>
-              <kbd className="hidden sm:inline-flex items-center rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-slate-600 border border-slate-200">
+              <kbd className="hidden sm:inline-flex items-center rounded bg-slate-100 px-1.5 py-0.5 font-mono text-[0.625rem] font-semibold text-slate-600 border border-slate-200">
                 F1
               </kbd>
             </div>
-            <p className="text-[11px] text-slate-500 truncate">
+            <p className="text-[0.6875rem] text-slate-500 truncate">
               Daily receipts, collections &amp; payment audit log
             </p>
           </div>
@@ -404,7 +404,7 @@ export const F1CashBook: React.FC = () => {
                 key={m.id}
                 type="button"
                 onClick={() => setModeFilter(m.id)}
-                className={`rounded-md px-2.5 py-1 text-[11px] font-semibold transition-colors ${
+                className={`rounded-md px-2.5 py-1 text-[0.6875rem] font-semibold transition-colors ${
                   modeFilter === m.id
                     ? 'bg-white text-navy-900 shadow-2xs ring-1 ring-slate-200/80'
                     : 'text-slate-500 hover:text-navy-900'
@@ -422,7 +422,7 @@ export const F1CashBook: React.FC = () => {
               type="date"
               value={reportDate}
               onChange={(e) => setReportDate(e.target.value)}
-              className="w-[116px] bg-transparent text-xs font-medium text-navy-900 focus:outline-none tabular-nums"
+              className="w-[7.25rem] bg-transparent text-xs font-medium text-navy-900 focus:outline-none tabular-nums"
               aria-label="F1 Cash Book date"
             />
           </div>
@@ -454,21 +454,21 @@ export const F1CashBook: React.FC = () => {
             <div className="flex items-center gap-2.5 min-w-0">
               <PlusCircle className="h-5 w-5 text-emerald-600 shrink-0" />
               <div>
-                <p className="text-[10px] font-bold tracking-wide text-slate-500 uppercase">C-Opening</p>
+                <p className="text-[0.625rem] font-bold tracking-wide text-slate-500 uppercase">C-Opening</p>
                 <p className="font-mono text-sm font-bold text-navy-900 tabular-nums">
                   {formatCurrency(openingCash)}
                 </p>
               </div>
             </div>
             <div className="text-right">
-              <p className="text-[10px] font-bold tracking-wide text-slate-500 uppercase">Cash in Hand</p>
+              <p className="text-[0.625rem] font-bold tracking-wide text-slate-500 uppercase">Cash in Hand</p>
               <p className="font-mono text-sm font-bold text-emerald-700 tabular-nums">
                 {formatCurrency(closingCashInHand)}
               </p>
             </div>
           </div>
 
-          <div className="grid grid-cols-[36px_1fr_92px] items-center border-b border-slate-200 bg-slate-50/80 px-4 py-2 text-[10px] font-bold tracking-wide text-slate-500 uppercase">
+          <div className="grid grid-cols-[2.25rem_1fr_5.75rem] items-center border-b border-slate-200 bg-slate-50/80 px-4 py-2 text-[0.625rem] font-bold tracking-wide text-slate-500 uppercase">
             <span>SNo</span>
             <div className="flex items-center gap-2">
               <span>Ledger Name</span>
@@ -489,11 +489,11 @@ export const F1CashBook: React.FC = () => {
               receipts.map((row, idx) => (
                 <div
                   key={row.id}
-                  className={`grid grid-cols-[36px_1fr_92px] items-start gap-x-1 px-4 py-3 text-xs transition-colors ${
+                  className={`grid grid-cols-[2.25rem_1fr_5.75rem] items-start gap-x-1 px-4 py-3 text-xs transition-colors ${
                     row.isReversed ? 'bg-slate-50/70 opacity-60' : 'hover:bg-slate-50/70'
                   }`}
                 >
-                  <span className="font-mono text-[11px] font-medium text-slate-400 pt-0.5 tabular-nums">
+                  <span className="font-mono text-[0.6875rem] font-medium text-slate-400 pt-0.5 tabular-nums">
                     {idx + 1}
                   </span>
 
@@ -501,31 +501,31 @@ export const F1CashBook: React.FC = () => {
                     <p className="font-semibold text-navy-900 uppercase tracking-tight leading-snug">
                       {row.ledgerName}{' '}
                       {row.partyCode && (
-                        <span className="font-mono text-[11px] font-normal text-slate-400">
+                        <span className="font-mono text-[0.6875rem] font-normal text-slate-400">
                           ({row.partyCode})
                         </span>
                       )}
                       {row.isReversed && (
-                        <span className="ml-2 text-[10px] font-semibold text-red-600 uppercase">
+                        <span className="ml-2 text-[0.625rem] font-semibold text-red-600 uppercase">
                           Reversed
                         </span>
                       )}
                     </p>
-                    <p className="font-mono text-[11px] text-slate-500">
+                    <p className="font-mono text-[0.6875rem] text-slate-500">
                       RECEIPT NO:{' '}
                       <span className="font-semibold text-navy-900">{row.voucherNo}</span>
                     </p>
                     {row.tagLabel && (
-                      <span className="inline-block rounded-md border border-emerald-200/80 bg-emerald-50 px-2 py-0.5 text-[11px] font-semibold text-emerald-800">
+                      <span className="inline-block rounded-md border border-emerald-200/80 bg-emerald-50 px-2 py-0.5 text-[0.6875rem] font-semibold text-emerald-800">
                         {row.tagLabel}
                       </span>
                     )}
                     <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5">
-                      <div className="flex flex-wrap items-center gap-1.5 text-[10px] text-slate-500 uppercase">
+                      <div className="flex flex-wrap items-center gap-1.5 text-[0.625rem] text-slate-500 uppercase">
                         <span>Collected by:</span>
                         <span className="font-bold text-navy-900">{row.staffName}</span>
                         <span
-                          className={`inline-flex items-center rounded px-1.5 py-0.5 font-mono text-[10px] font-bold ${
+                          className={`inline-flex items-center rounded px-1.5 py-0.5 font-mono text-[0.625rem] font-bold ${
                             row.isCash
                               ? 'bg-sky-50 text-sky-700 border border-sky-200/70'
                               : 'bg-teal-50 text-teal-700 border border-teal-200/70'
@@ -539,7 +539,7 @@ export const F1CashBook: React.FC = () => {
                         <button
                           type="button"
                           onClick={() => setReverseTarget(row)}
-                          className="inline-flex items-center gap-1 rounded-md border border-red-200 bg-red-50/70 px-2 py-0.5 text-[10px] font-semibold text-red-600 hover:bg-red-100 transition-colors no-print"
+                          className="inline-flex items-center gap-1 rounded-md border border-red-200 bg-red-50/70 px-2 py-0.5 text-[0.625rem] font-semibold text-red-600 hover:bg-red-100 transition-colors no-print"
                         >
                           <XCircle className="h-3 w-3" />
                           Cancel
@@ -567,21 +567,21 @@ export const F1CashBook: React.FC = () => {
             <div className="flex items-center gap-2.5 min-w-0">
               <MinusCircle className="h-5 w-5 text-red-500 shrink-0" />
               <div>
-                <p className="text-[10px] font-bold tracking-wide text-slate-500 uppercase">Receipt Total</p>
+                <p className="text-[0.625rem] font-bold tracking-wide text-slate-500 uppercase">Receipt Total</p>
                 <p className="font-mono text-sm font-bold text-navy-900 tabular-nums">
                   {formatCurrency(receiptTotal)}
                 </p>
               </div>
             </div>
             <div className="text-right">
-              <p className="text-[10px] font-bold tracking-wide text-slate-500 uppercase">Payment Total</p>
+              <p className="text-[0.625rem] font-bold tracking-wide text-slate-500 uppercase">Payment Total</p>
               <p className="font-mono text-sm font-bold text-red-600 tabular-nums">
                 {formatCurrency(paymentTotal)}
               </p>
             </div>
           </div>
 
-          <div className="grid grid-cols-[36px_1fr_92px] items-center border-b border-slate-200 bg-slate-50/80 px-4 py-2 text-[10px] font-bold tracking-wide text-slate-500 uppercase">
+          <div className="grid grid-cols-[2.25rem_1fr_5.75rem] items-center border-b border-slate-200 bg-slate-50/80 px-4 py-2 text-[0.625rem] font-bold tracking-wide text-slate-500 uppercase">
             <span>SNo</span>
             <div className="flex items-center gap-2">
               <span>Ledger Name</span>
@@ -600,11 +600,11 @@ export const F1CashBook: React.FC = () => {
               payments.map((row, idx) => (
                 <div
                   key={row.id}
-                  className={`grid grid-cols-[36px_1fr_92px] items-start gap-x-1 px-4 py-3 text-xs transition-colors ${
+                  className={`grid grid-cols-[2.25rem_1fr_5.75rem] items-start gap-x-1 px-4 py-3 text-xs transition-colors ${
                     row.isReversed ? 'bg-slate-50/70 opacity-60' : 'hover:bg-slate-50/70'
                   }`}
                 >
-                  <span className="font-mono text-[11px] font-medium text-slate-400 pt-0.5 tabular-nums">
+                  <span className="font-mono text-[0.6875rem] font-medium text-slate-400 pt-0.5 tabular-nums">
                     {idx + 1}
                   </span>
 
@@ -612,30 +612,30 @@ export const F1CashBook: React.FC = () => {
                     <p className="font-semibold text-navy-900 uppercase tracking-tight leading-snug">
                       {row.ledgerName}{' '}
                       {row.partyCode && (
-                        <span className="font-mono text-[11px] font-normal text-slate-400">
+                        <span className="font-mono text-[0.6875rem] font-normal text-slate-400">
                           ({row.partyCode})
                         </span>
                       )}
                       {row.isReversed && (
-                        <span className="ml-2 text-[10px] font-semibold text-red-600 uppercase">
+                        <span className="ml-2 text-[0.625rem] font-semibold text-red-600 uppercase">
                           Reversed
                         </span>
                       )}
                     </p>
-                    <p className="font-mono text-[11px] text-slate-500">
+                    <p className="font-mono text-[0.6875rem] text-slate-500">
                       VOUCHER NO:{' '}
                       <span className="font-semibold text-navy-900">{row.voucherNo}</span>
                     </p>
                     {row.narration && (
-                      <p className="text-[11px] text-slate-600 leading-relaxed">
+                      <p className="text-[0.6875rem] text-slate-600 leading-relaxed">
                         {row.narration}
                       </p>
                     )}
                     <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5">
-                      <div className="flex flex-wrap items-center gap-1.5 text-[10px] text-slate-500 uppercase">
+                      <div className="flex flex-wrap items-center gap-1.5 text-[0.625rem] text-slate-500 uppercase">
                         <span>Paid by:</span>
                         <span className="font-bold text-navy-900">{row.staffName}</span>
-                        <span className="inline-flex items-center rounded border border-red-200/80 bg-red-50 px-1.5 py-0.5 font-mono text-[10px] font-bold text-red-700">
+                        <span className="inline-flex items-center rounded border border-red-200/80 bg-red-50 px-1.5 py-0.5 font-mono text-[0.625rem] font-bold text-red-700">
                           {row.mode}
                         </span>
                       </div>
@@ -644,7 +644,7 @@ export const F1CashBook: React.FC = () => {
                         <button
                           type="button"
                           onClick={() => setReverseTarget(row)}
-                          className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-white px-2 py-0.5 text-[10px] font-semibold text-slate-600 hover:bg-slate-100 transition-colors no-print"
+                          className="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-white px-2 py-0.5 text-[0.625rem] font-semibold text-slate-600 hover:bg-slate-100 transition-colors no-print"
                         >
                           <RotateCcw className="h-3 w-3" />
                           Reverse
@@ -668,7 +668,7 @@ export const F1CashBook: React.FC = () => {
       </div>
 
       {/* Bottom Audit Reconciliation Strip */}
-      <div className="rounded-xl erp-surface px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 text-[11px]">
+      <div className="rounded-xl erp-surface px-4 py-2.5 flex flex-wrap items-center justify-between gap-3 text-[0.6875rem]">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-slate-600 tabular-nums">
           <span>
             Opening Cash: <strong className="text-navy-900">{formatCurrency(openingCash)}</strong>

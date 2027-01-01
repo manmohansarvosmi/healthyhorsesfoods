@@ -147,11 +147,11 @@ export const KitchenPage: React.FC = () => {
                 </div>
                 <div className="flex items-center gap-6 text-right">
                   <div>
-                    <p className="text-[11px] text-slate-500">Cost / Serving</p>
+                    <p className="text-[0.6875rem] text-slate-500">Cost / Serving</p>
                     <p className="font-mono text-base font-semibold text-navy-900 tabular-nums">{formatCurrency(calc.costPerServing)}</p>
                   </div>
                   <div>
-                    <p className="text-[11px] text-slate-500">Total Batch Cost</p>
+                    <p className="text-[0.6875rem] text-slate-500">Total Batch Cost</p>
                     <p className="font-mono text-base font-semibold text-teal-700 tabular-nums">{formatCurrency(calc.totalCost)}</p>
                   </div>
                 </div>
@@ -161,7 +161,7 @@ export const KitchenPage: React.FC = () => {
               <div className="overflow-x-auto">
                 <table className="w-full text-left border-collapse text-sm">
                   <thead>
-                    <tr className="border-b border-slate-200 bg-slate-50 text-[11px] font-semibold text-slate-600">
+                    <tr className="border-b border-slate-200 bg-slate-50 text-[0.6875rem] font-semibold text-slate-600">
                       <th className="px-5 py-2.5">Ingredient</th>
                       <th className="px-5 py-2.5 text-right">Per Serving</th>
                       <th className="px-5 py-2.5 text-right">Required ({targetServings})</th>

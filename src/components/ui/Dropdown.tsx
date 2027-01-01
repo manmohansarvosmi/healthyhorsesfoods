@@ -122,7 +122,7 @@ export const Dropdown: React.FC<DropdownProps> = ({
       >
         <span className="flex items-center gap-2 min-w-0 flex-1">
           {selected?.badge && (
-            <span className="inline-flex shrink-0 items-center rounded bg-navy-50 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-navy-700">
+            <span className="inline-flex shrink-0 items-center rounded bg-navy-50 px-1.5 py-0.5 font-mono text-[0.625rem] font-semibold text-navy-700">
               {selected.badge}
             </span>
           )}
@@ -144,7 +144,7 @@ export const Dropdown: React.FC<DropdownProps> = ({
           ref={listRef}
           role="listbox"
           className={cn(
-            'absolute top-full z-50 mt-1.5 min-w-[230px] max-h-72 overflow-y-auto rounded-xl border border-slate-200/90 bg-white p-1.5 shadow-[0_12px_32px_-8px_rgba(15,34,61,0.18),0_2px_6px_rgba(15,34,61,0.06)]',
+            'absolute top-full z-50 mt-1.5 min-w-[14.375rem] max-h-72 overflow-y-auto rounded-xl border border-slate-200/90 bg-white p-1.5 shadow-[0_12px_32px_-8px_rgba(15,34,61,0.18),0_2px_6px_rgba(15,34,61,0.06)]',
             align === 'right' ? 'right-0' : 'left-0',
             menuClassName
           )}
@@ -176,7 +176,7 @@ export const Dropdown: React.FC<DropdownProps> = ({
                     {opt.badge && (
                       <span
                         className={cn(
-                          'inline-flex shrink-0 items-center rounded px-1.5 py-0.5 font-mono text-[10px] font-semibold',
+                          'inline-flex shrink-0 items-center rounded px-1.5 py-0.5 font-mono text-[0.625rem] font-semibold',
                           isSelected
                             ? 'bg-teal-600 text-white'
                             : 'bg-slate-100 text-slate-600'
@@ -189,7 +189,7 @@ export const Dropdown: React.FC<DropdownProps> = ({
                     <span className="min-w-0">
                       <span className="block truncate">{opt.label}</span>
                       {opt.sublabel && (
-                        <span className={cn('block truncate text-[10px] font-normal', isSelected ? 'text-teal-700/80' : 'text-slate-400')}>
+                        <span className={cn('block truncate text-[0.625rem] font-normal', isSelected ? 'text-teal-700/80' : 'text-slate-400')}>
                           {opt.sublabel}
                         </span>
                       )}

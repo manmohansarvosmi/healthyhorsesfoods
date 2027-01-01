@@ -85,7 +85,7 @@ export const PurchasePage: React.FC = () => {
           exportFilename="purchase_orders"
           exportTitle="Purchase Orders & GRN Register"
           columns={[
-            { key: 'poNo', header: 'PO No.', render: (r) => <div><p className="font-mono text-xs font-medium text-navy-900">{r.poNo}</p><p className="font-mono text-[11px] text-slate-500">{r.grnNo || 'Pending GRN'}</p></div> },
+            { key: 'poNo', header: 'PO No.', render: (r) => <div><p className="font-mono text-xs font-medium text-navy-900">{r.poNo}</p><p className="font-mono text-[0.6875rem] text-slate-500">{r.grnNo || 'Pending GRN'}</p></div> },
             { key: 'vendorId', header: 'Vendor', render: (r) => state.vendors.find((v) => v.id === r.vendorId)?.name || r.vendorId },
             { key: 'date', header: 'PO Date', render: (r) => <span className="font-mono text-xs">{r.date}</span> },
             { key: 'totalAmount', header: 'Total (incl. GST)', align: 'right', render: (r) => <span className="font-mono font-medium">{formatCurrency(r.totalAmount)}</span> },
@@ -130,7 +130,7 @@ export const PurchasePage: React.FC = () => {
             { key: 'date', header: 'Date', render: (r) => <span className="font-mono text-xs">{r.date}</span> },
             { key: 'requestedBy', header: 'Requested By' },
             { key: 'totalEstimate', header: 'Est. Value', align: 'right', render: (r) => <span className="font-mono">{formatCurrency(r.totalEstimate)}</span> },
-            { key: 'remarks', header: 'Remarks', className: 'max-w-[200px] truncate' },
+            { key: 'remarks', header: 'Remarks', className: 'max-w-[12.5rem] truncate' },
             { key: 'status', header: 'Status', render: (r) => <StatusText status={r.status} /> },
             {
               key: 'actions',
