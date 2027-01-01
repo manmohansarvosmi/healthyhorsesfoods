@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Food & Operations ERP",
+  "description": "Enterprise multi-branch hospital food service, HRMS, kitchen production, inventory, billing, POS, and double-entry finance ERP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
